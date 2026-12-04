@@ -38,10 +38,10 @@ function ReviewsPage() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
-            eyebrow="Customer Feedback"
+            eyebrow="Imported Google Review Excerpts"
             center={false}
             title={`Real Reviews for ${business.name}`}
-            text={`Verified experiences from homeowners and local businesses across Mesa, Gilbert, Chandler, Tempe, Scottsdale, and the East Valley.`}
+            text={`The 21 review entries below were imported from the supplied Google review export, preserving the original wording and sentiment, including the negative review.`}
           />
 
           {/* VERIFIED RATING SUMMARY BANNER */}
@@ -85,12 +85,16 @@ function ReviewsPage() {
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="flex gap-1 text-amber-500">
-                      <Star className="h-4 w-4 fill-current" />
-                      <Star className="h-4 w-4 fill-current" />
-                      <Star className="h-4 w-4 fill-current" />
-                      <Star className="h-4 w-4 fill-current" />
-                      <Star className="h-4 w-4 fill-current" />
+                    <div
+                      className="flex gap-1 text-amber-500"
+                      aria-label={`${t.rating ?? "Unrated"} out of 5 stars`}
+                    >
+                      {[1, 2, 3, 4, 5].map((s) => (
+                        <Star
+                          key={s}
+                          className={`h-4 w-4 ${t.rating && s <= t.rating ? "fill-current" : ""}`}
+                        />
+                      ))}
                     </div>
                     {t.service && (
                       <span className="rounded-full bg-primary/10 px-2.5 py-0.5 text-[11px] font-semibold text-primary">
@@ -98,9 +102,20 @@ function ReviewsPage() {
                       </span>
                     )}
                   </div>
-                  <blockquote className="text-sm leading-relaxed text-muted-foreground whitespace-pre-wrap">
-                    "{t.text}"
-                  </blockquote>
+                  {t.text ? (
+                    <blockquote className="text-sm leading-relaxed text-muted-foreground whitespace-pre-wrap">
+                      “{t.text}”
+                    </blockquote>
+                  ) : (
+                    <p className="text-sm leading-relaxed text-muted-foreground">
+                      No written review body was present in the supplied Google export.
+                    </p>
+                  )}
+                  {t.sourceNote && (
+                    <p className="mt-4 border-l-2 border-primary/30 pl-3 text-xs italic text-muted-foreground">
+                      {t.sourceNote}
+                    </p>
+                  )}
                 </div>
 
                 <figcaption className="mt-6 flex items-center justify-between border-t border-border pt-4">
@@ -113,7 +128,9 @@ function ReviewsPage() {
                       <div className="text-xs text-muted-foreground">{t.time}</div>
                     </div>
                   </div>
-                  <span className="text-[11px] font-medium text-muted-foreground">Verified</span>
+                  <span className="text-[11px] font-medium text-muted-foreground">
+                    Supplied Google review
+                  </span>
                 </figcaption>
               </figure>
             ))}

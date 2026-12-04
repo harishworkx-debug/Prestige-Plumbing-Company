@@ -122,7 +122,14 @@ export const serviceSchema = (name: string, description: string, path: string, c
   areaServed: { "@type": "City", name: `${city}, Arizona` },
 });
 
-export const reviewsSchema = (reviewsList: { name: string; text: string; time: string }[]) => ({
+export const reviewsSchema = (
+  reviewsList: {
+    name: string;
+    text: string;
+    time: string;
+    rating?: number;
+  }[],
+) => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
   name: business.name,
@@ -140,12 +147,16 @@ export const reviewsSchema = (reviewsList: { name: string; text: string; time: s
       "@type": "Person",
       name: r.name,
     },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: "5",
-      bestRating: "5",
-    },
-    reviewBody: r.text,
+    ...(r.rating
+      ? {
+          reviewRating: {
+            "@type": "Rating",
+            ratingValue: String(r.rating),
+            bestRating: "5",
+          },
+        }
+      : {}),
+    ...(r.text.trim() ? { reviewBody: r.text } : {}),
   })),
 });
 

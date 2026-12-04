@@ -246,8 +246,9 @@ function Home() {
         <h2>Customer Reviews & Testimonials</h2>
         {testimonials.map((t, i) => (
           <article key={i}>
-            <p>Rating: 5/5 stars</p>
-            <blockquote>{t.text}</blockquote>
+            <p>{t.rating ? `Rating: ${t.rating}/5 stars` : "Rating not supplied"}</p>
+            {t.text && <blockquote>{t.text}</blockquote>}
+            {t.sourceNote && <p>{t.sourceNote}</p>}
             <cite>
               — {t.name}, {t.time}
             </cite>
