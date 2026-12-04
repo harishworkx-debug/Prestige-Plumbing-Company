@@ -1,15 +1,15 @@
 export const SITE_URL = "https://www.prestigeplumbingcompany.com";
 
 export const business = {
-  name: "Plumbing Company Mesa",
+  name: "Prestige Plumbing Company",
   legalType: "Licensed Plumbing Contractor",
   rocLicense: "Licensed & Insured",
   rocLicenseUrl: "",
   rocClassification: "Commercial & Residential Plumbing Contractor",
 
   url: SITE_URL,
-  phoneDisplay: "(480) 681-3808",
-  phoneHref: "tel:4806813808",
+  phoneDisplay: "+1 (480) 885-4724",
+  phoneHref: "tel:+14808854724",
   email: "info@prestigeplumbingcompany.com",
   street: "1120 E Jarvis Ave",
   city: "Mesa",
@@ -19,9 +19,9 @@ export const business = {
   hours: "Open 24 Hours — Emergency Service Available 24/7",
   lat: 33.4099434,
   lng: -111.8093683,
-  mapLink: "https://maps.google.com/?q=1120+E+Jarvis+Ave,+Mesa,+AZ+85204",
+  mapLink: "https://maps.app.goo.gl/z42AQS4zfJBk9zb86",
   mapEmbed:
-    "https://maps.google.com/maps?q=1120+E+Jarvis+Ave,+Mesa,+AZ+85204&t=&z=14&ie=UTF8&iwloc=&output=embed",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.50991853171!2d-111.80936828905934!3d33.40994785126149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872ba70be73a5803%3A0x56e9aa95dc356cab!2sPrestige%20Plumbing%20Company!5e0!3m2!1sen!2sin!4v1796378880057!5m2!1sen!2sin",
 };
 
 export const socials = [
@@ -33,7 +33,7 @@ export const socials = [
 
 export const stats = [
   { value: "100%", label: "Licensed & Insured" },
-  { value: "4.7★", label: "Google Rating" },
+  { value: "4.7★", label: "Google Rating · 21 Reviews" },
   { value: "10+", label: "East Valley Cities Served" },
   { value: "24/7", label: "Emergency Dispatch" },
 ];
@@ -138,7 +138,6 @@ export const navServiceSlugs = [
 
 export const industries = [];
 
-
 export const allServices = [
   "Emergency Plumbing",
   "Residential Plumbing",
@@ -168,71 +167,67 @@ export const allServices = [
 
 export const testimonials = [
   {
-    name: "Amanda Leyva",
-    time: "7 months ago",
-    text: "This company does beautiful work. You can tell they pride themselves on quality work. Their plumbers are very knowledgeable and honest. Even though they are very quick the quality and customer service does not lack. I highly recommend this company!! Thank you for providing me with ease of mind and quality plumbing.",
+    name: "Nick",
+    time: "1 year ago",
+    service: "Toilet Repair",
+    text: "Prestige plumbing is an amazing company. Helped install a new toilet after testing every scenario and identifying the issue. Great family owned business. I’d recommend them to EVERYONE.",
   },
   {
     name: "Robert Cole",
     time: "6 years ago",
-    text: "Came on date that was scheduled, was prompt and did not exceed quoted cost. We need to re-route our water softener pipe which I physically could not do. Raul quickly determined parts needed, ordered them and came over and knocked out the work quickly.",
+    text: "Came on date that was scheduled, was prompt and did not exceed quoted cost. We needed to re-route our water softener pipe which I physically could not do. Raul quickly determined parts needed, ordered them and came over and knocked out the work quickly.",
   },
   {
     name: "sthrnkali7",
     time: "4 years ago",
-    text: "Thank you for coming out, especially because it was raining!!! The shut off valve & spout for my garage swamp cooler came out better then I expected. Great quality work and no mess left behind. Great customer service and very professional!!! Will be sharing your info with everyone that ask “do you know a good plumber” A++++",
+    text: "Thank you for coming out, especially because it was raining!!! The shut off valve & spout for my garage swamp cooler came out better than I expected. Great quality work and no mess left behind. Great customer service and very professional!!!",
+  },
+  {
+    name: "Amanda Leyva",
+    time: "9 months ago",
+    text: "This company does beautiful work. You can tell they pride themselves on quality work. Their plumbers are very knowledgeable and honest. Even though they are very quick the quality and customer service does not lack. I highly recommend this company!!",
   },
   {
     name: "Chad Barth",
-    text: "Jessie and Raul were great to work with as they had to replace the majority of our gas lines in the entire home. They were professional, honest, trustworthy and great to work with. They were always on time and great communicators and all around, just great guys. They did an awesome job of cleaning up my landscaping after having to dig trenches all over which I was very happy with. I would highly recommend this plumbing company, don’t go anywhere else!",
+    time: "5 years ago",
+    service: "Gas Line Repair",
+    text: "Jessie and Raul were great to work with as they had to replace the majority of our gas lines in the entire home. They were professional, honest, trustworthy and great to work with. They were always on time and great communicators. I would highly recommend Prestige Plumbing, don’t go anywhere else!",
   },
   {
     name: "Christine Aguilar-Barth",
     time: "5 years ago",
-    service: "Gas Line Repair & Inspection",
-    text: "Plumbing Company Mesa just completed a big job for us and we’re extremely satisfied! They gave us a professional opinion and details on what it took to eradicate our gas leak problems. They were extremely knowledgeable, professional, and fair in price. Never did I doubt they weren’t up for the job! If your looking for a small or large job please consider this crew, you won’t be disappointed…AND they do it right! Thanks Jesse and Raul!!!",
+    service: "Gas Leak Repair",
+    text: "Prestige Plumbing just completed a big job for us and we’re extremely satisfied! They gave us a professional opinion and details on what it took to eradicate our gas leak problems. They were extremely knowledgeable, professional, and fair in price. They do it right!",
   },
   {
     name: "D Chavez",
     time: "5 years ago",
-    service: "Emergency Sewer Collapse Repair",
-    text: "Old sewer pipes collapsed and left me with an emergency situation. Two other companies did some demo work, and I was left with a disaster and an estimate I could not afford. Plumbing Company Mesa came in with an estimate that was fair and thorough (unlike the other company that wanted to charge more for less work). Their schedule was full, but they fit me in and even worked to accommodate some scheduling issues I had. I observed them working and asked a million questions, but they took the time to explain what they were doing and answered every question I had.\n\nThis was an extensive job (they cut concrete and dug trenches in my house), and I have never seen more hardworking and respectful employees. They were honest, patient, and helpful, and they did not try to talk me into anything that was not necessary.\n\nI won’t have to worry about plumbing for a very long time, but if I did I would call them again. Thanks Raul!",
+    service: "Sewer Repair",
+    text: "Old sewer pipes collapsed and left me with an emergency situation. Prestige Plumbing came in with an estimate that was fair and thorough. They were honest, patient, and helpful, and they did not try to talk me into anything that was not necessary. If I did have another plumbing issue, I would call Prestige Plumbing.",
   },
   {
     name: "Laurie Suprock",
     time: "5 years ago",
-    service: "Gas Line & Whole-Home Water Filter",
-    text: "Plumbing Company Mesa is Number 1 in my book 😊\n\nOn Monday I called about 6 plumbers, several did not answer their phones or if I left a message, they did not call me back. Two said they could come and look for an estimate by Friday or Saturday. Raul said he would be at my home in a few hours and he was. He took a look at my job, an additional gas line for a new dryer and gave options on how to complete the work and then gave me a quote that seemed very reasonable. I also asked him to add in a whole house water filter system. Again, the price was fair and reasonable. I agreed to have him do the work and let me know that he could get his crew to start in two days. Two days later he called before he came but arrived around 9:00 after picking up parts and started the work (3 men). They worked in that hot attic and did not complain and did additional work not put into the estimate to make the job more efficient and safe. Because of a few fitting issues the work was not complete in a day but they were back at it the next morning and finished in a good timeframe. The work looked excellent!!! Strong workmanship warranty.\n\nMy bottom line is Friendly, Fast, Affordable. They will be my first call for any plumbing job from now on.\n\nJohn S",
-  },
-  {
-    name: "Marcus D.",
-    time: "1 year ago",
-    service: "Emergency Water Heater Replacement",
-    text: "Our water heater ruptured late in the evening. Raul and the Plumbing Company Mesa team answered immediately, walked us through shutting off the main water valve to prevent interior drywall damage, and had a technician at our Mesa home first thing the next morning with a replacement tank. Upfront pricing, licensed craftsmanship, and no surprise charges.",
+    service: "Gas Line & Water Filter",
+    text: "My bottom line is Friendly, Fast, Affordable. Prestige will be my first call for any plumbing job from now on. The work looked excellent, they worked hard, and they cleaned up after themselves.",
   },
   {
     name: "Anthony Chabarria",
     time: "6 years ago",
-    service: "Commercial Plumbing Buildout",
-    text: "Hired Plumbing Company Mesa to install shampoo bowls and sinks in my salon. They did absolutely a Marvelous job. I Do recommend them. You will not be disappointed. I will be calling them for every service from now on.",
-  },
-  {
-    name: "Lili Leyva",
-    time: "6 years ago",
     service: "Salon Plumbing Installation",
-    text: "I am very pleased with this plumbing company! Jesse and his team did the plumbing in my salon, they were very punctual and professional. They are my go to, I only trust them! I highly recommend them to everyone.",
+    text: "Hired Prestige Plumbing to install shampoo bowls and sinks in my salon. They did absolutely a marvelous job. I do recommend them. You will not be disappointed.",
   },
   {
     name: "John Poirier",
     time: "6 years ago",
     service: "Bathroom Remodel Plumbing",
-    text: "Professional. Punctual. Positive. Polite. Their service says it all. Raul helped us with a plumbing situation during a bath remodel when the original plumber said it was too complicated. Raul came right over, gave us the proper direction and set the plan in motion. He was available right up to the end of the project. Thanks Raul and thanks to the plumbing team.",
-  }
+    text: "Professional. Punctual. Positive. Prestige. Raul helped us with a plumbing situation during a bath remodel when the original plumber said it was too complicated. Raul came right over, gave us the proper direction and set the plan in motion.",
+  },
 ];
 export const homeFaqs = [
   {
     q: "How do your plumbing services work?",
-    a: "When you call Plumbing Company Mesa at (480) 681-3808, our live dispatchers gather your details and immediately route a licensed, bonded, and insured plumbing technician directly to your property.",
+    a: "When you call Prestige Plumbing Company at (480) 885-4724, our live dispatchers gather your details and immediately route a licensed, bonded, and insured plumbing technician directly to your property.",
   },
   {
     q: "Do you offer 24 hour emergency plumbing in Mesa and the East Valley?",
@@ -240,7 +235,7 @@ export const homeFaqs = [
   },
   {
     q: "Are your plumbers licensed, bonded and insured in Arizona?",
-    a: "Yes. Plumbing Company Mesa is fully licensed, bonded, and insured in Arizona. All technicians are covered by full bonding and general liability insurance.",
+    a: "Yes. Prestige Plumbing Company is fully licensed, bonded, and insured in Arizona. All technicians are covered by full bonding and general liability insurance.",
   },
   {
     q: "How much does a plumbing repair cost?",

@@ -81,7 +81,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Licensed, bonded and insured plumbing contractor serving Mesa & the Phoenix metro. 24/7 emergency plumbing. Call (480) 681-3808.",
+          "Licensed, bonded and insured plumbing contractor serving Mesa & the Phoenix metro. 24/7 emergency plumbing. Call (480) 885-4724.",
       },
       { name: "author", content: business.name },
       { property: "og:site_name", content: business.name },
@@ -98,11 +98,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", sizes: "any" },
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
-
     ],
-    scripts: [
-      { type: "application/ld+json", children: JSON.stringify(localBusinessSchema) },
-    ],
+    scripts: [{ type: "application/ld+json", children: JSON.stringify(localBusinessSchema) }],
   }),
   shellComponent: RootShell,
   component: RootComponent,

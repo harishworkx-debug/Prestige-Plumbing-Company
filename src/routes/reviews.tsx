@@ -13,7 +13,10 @@ export const Route = createFileRoute("/reviews")({
     meta: meta(title, description, "/reviews"),
     links: [{ rel: "canonical", href: abs("/reviews") }],
     scripts: [
-      { type: "application/ld+json", children: JSON.stringify(webPageSchema(title, description, "/reviews")) },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(webPageSchema(title, description, "/reviews")),
+      },
       { type: "application/ld+json", children: JSON.stringify(reviewsSchema(testimonials)) },
       {
         type: "application/ld+json",
@@ -52,7 +55,7 @@ function ReviewsPage() {
                   ))}
                 </div>
                 <div className="text-xs font-semibold text-muted-foreground">
-                  Verified Google Customer Rating
+                  Google Business Rating
                 </div>
               </div>
             </div>
@@ -61,7 +64,7 @@ function ReviewsPage() {
 
             <div className="flex items-center gap-2 text-xs font-semibold text-muted-foreground">
               <CheckCircle2 className="h-4 w-4 text-primary" />
-              <span>25+ Public Google Reviews</span>
+              <span>21 Public Google Reviews</span>
             </div>
 
             <div className="flex items-center gap-2 text-xs font-semibold text-muted-foreground">

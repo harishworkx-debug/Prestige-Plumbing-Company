@@ -1,13 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { motion } from "framer-motion";
-import {
-  ShieldCheck,
-  Clock,
-  Wrench,
-  CheckCircle2,
-  ArrowRight,
-  MapPin,
-} from "lucide-react";
+import { ShieldCheck, Clock, Wrench, CheckCircle2, ArrowRight, MapPin } from "lucide-react";
 import { images } from "@/data/images";
 import { business, homeFaqs, process, whyChoose, testimonials, stats } from "@/data/site";
 import { services } from "@/data/services";
@@ -20,8 +13,8 @@ import { abs, faqSchema, meta, breadcrumbSchema, reviewsSchema } from "@/lib/seo
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: meta(
-      `Plumber in Mesa, AZ | 24/7 Emergency Plumbing | Plumbing Company Mesa`,
-      `Need a licensed plumber in Mesa, AZ? Plumbing Company Mesa provides 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 681-3808.`,
+      `Plumber in Mesa, AZ | 24/7 Emergency Plumbing | Prestige Plumbing Company`,
+      `Need a licensed plumber in Mesa, AZ? Prestige Plumbing Company provides 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 885-4724.`,
       "/",
     ),
     links: [{ rel: "canonical", href: abs("/") }],
@@ -59,16 +52,19 @@ function Home() {
             className="max-w-3xl text-secondary-foreground"
           >
             <span className="inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-bold tracking-[0.18em] uppercase backdrop-blur">
-              <ShieldCheck className="h-4 w-4 text-accent" /> 24/7 Mesa Dispatch · Licensed & Insured
+              <ShieldCheck className="h-4 w-4 text-accent" /> 24/7 Mesa Dispatch · Licensed &
+              Insured
             </span>
             <h1 className="mt-6 font-display text-4xl leading-[1.05] font-bold sm:text-5xl lg:text-6xl">
               Mesa's Trusted Family-Owned Plumbing Contractor
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-secondary-foreground/80">
-              Expert residential and commercial plumbing by master technicians based at 1120 E Jarvis Ave in Mesa. Flat-rate written pricing, 24/7 emergency dispatch, and guaranteed craftsmanship across the East Valley.
+              Expert residential and commercial plumbing by master technicians based at 1120 E
+              Jarvis Ave in Mesa. Flat-rate written pricing, 24/7 emergency dispatch, and guaranteed
+              craftsmanship across the East Valley.
             </p>
             <div className="mt-9 flex flex-wrap items-center gap-4">
-              <CTAButtons dark label="Call (480) 681-3808" />
+              <CTAButtons dark label="Call (480) 885-4724" />
               <Link
                 to="/services"
                 className="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-6 py-3.5 text-sm font-bold text-white backdrop-blur transition-colors hover:bg-white/20"
@@ -101,20 +97,27 @@ function Home() {
         <div className="mx-auto grid max-w-7xl gap-12 px-4 lg:grid-cols-1 lg:px-8">
           <Reveal>
             <span className="text-xs font-bold tracking-[0.22em] text-primary uppercase">
-              Mesa Plumbing Contractor
+              Mesa Plumbing Contractor · 4.7★ Google Rating
             </span>
             <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">
               Family-Owned Plumbing Excellence Grounded In Mesa, Arizona
             </h2>
             <div className="mt-5 space-y-4 leading-relaxed text-muted-foreground">
               <p>
-                {business.name} is a family-owned plumbing contractor dedicated to protecting Arizona homes and commercial properties. Based at 1120 E Jarvis Ave in Mesa, our team is who local families rely on when water is where it shouldn’t be.
+                {business.name} is a family-owned plumbing contractor dedicated to protecting
+                Arizona homes and commercial properties. Based at 1120 E Jarvis Ave in Mesa, our
+                team is who local families rely on when water is where it shouldn’t be.
               </p>
               <p>
-                Arizona plumbing presents unique local challenges: heavy municipal water hardness that destroys water heater tanks, aggressive caliche soils that stress underground sewer lines, and concrete slab foundations that require precision acoustic detection rather than destructive digging.
+                Arizona plumbing presents unique local challenges: heavy municipal water hardness
+                that destroys water heater tanks, aggressive caliche soils that stress underground
+                sewer lines, and concrete slab foundations that require precision acoustic detection
+                rather than destructive digging.
               </p>
               <p>
-                Every service truck we dispatch is equipped as a complete mobile workshop with color sewer inspection cameras, 4,000 PSI hydro-jetters, and calibrated diagnostic tools. We provide upfront, flat-rate pricing in writing before any work begins.
+                Every service truck we dispatch is equipped as a complete mobile workshop with color
+                sewer inspection cameras, 4,000 PSI hydro-jetters, and calibrated diagnostic tools.
+                We provide upfront, flat-rate pricing in writing before any work begins.
               </p>
             </div>
             <div className="mt-8 flex flex-wrap gap-4">
@@ -134,7 +137,7 @@ function Home() {
       <section className="surface-panel py-20">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
-            eyebrow="Why Choose Plumbing Company Mesa"
+            eyebrow="Why Choose Prestige Plumbing Company"
             title="The Difference Between A Corporate Chain And A Family-Owned Contractor"
             text="We provide expert plumbing solutions tailored to your home, backed by our commitment to excellent service."
           />
@@ -182,7 +185,9 @@ function Home() {
                     <h3 className="font-display text-xl font-bold text-primary group-hover:underline">
                       {s.name}
                     </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.tagline}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                      {s.tagline}
+                    </p>
                   </div>
                 </Link>
               </Reveal>
@@ -202,7 +207,8 @@ function Home() {
               Burst Pipe? Sewage Backup? No Hot Water? We Answer At Any Hour.
             </h2>
             <p className="mt-3 max-w-2xl text-secondary-foreground/70">
-              Call our dispatch team for immediate guidance on shutting off water while a fully stocked truck is dispatched to your residential address.
+              Call our dispatch team for immediate guidance on shutting off water while a fully
+              stocked truck is dispatched to your residential address.
             </p>
           </div>
           <CTAButtons dark label="Emergency Plumbing" />
@@ -236,7 +242,9 @@ function Home() {
           <article key={i}>
             <p>Rating: 5/5 stars</p>
             <blockquote>{t.text}</blockquote>
-            <cite>— {t.name}, {t.time}</cite>
+            <cite>
+              — {t.name}, {t.time}
+            </cite>
           </article>
         ))}
       </div>
@@ -309,8 +317,6 @@ function Home() {
           </div>
         </div>
       </section>
-
-
 
       <CTABand
         title="Get Fast Plumbing Help Today"

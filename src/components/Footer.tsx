@@ -18,18 +18,20 @@ export function Footer() {
             </div>
             <p className="mt-4 text-sm leading-relaxed text-secondary-foreground/70">
               {business.name} is a family-owned, licensed, bonded, and insured plumbing contractor
-              based in Mesa, AZ. We deliver honest flat-rate pricing, master
-              craftsmanship, and rapid 24/7 emergency dispatch across the East Valley.
+              based in Mesa, AZ. We deliver honest flat-rate pricing, master craftsmanship, and
+              rapid 24/7 emergency dispatch across the East Valley.
             </p>
             <div className="mt-5 flex flex-wrap gap-2">
-              {["Licensed & Insured", "24/7 Emergency", "Bonded & Insured", "Family-Owned"].map((b) => (
-                <span
-                  key={b}
-                  className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-wide uppercase"
-                >
-                  {b}
-                </span>
-              ))}
+              {["Licensed & Insured", "24/7 Emergency", "Bonded & Insured", "Family-Owned"].map(
+                (b) => (
+                  <span
+                    key={b}
+                    className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-wide uppercase"
+                  >
+                    {b}
+                  </span>
+                ),
+              )}
             </div>
           </div>
 
@@ -102,7 +104,11 @@ export function Footer() {
             </ul>
             <nav className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-xs font-semibold">
               {nav.map((n) => (
-                <Link key={n.to} to={n.to} className="text-secondary-foreground/60 hover:text-accent">
+                <Link
+                  key={n.to}
+                  to={n.to}
+                  className="text-secondary-foreground/60 hover:text-accent"
+                >
                   {n.label}
                 </Link>
               ))}
@@ -111,8 +117,14 @@ export function Footer() {
         </div>
 
         <div className="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-secondary-foreground/50 sm:flex-row sm:items-center sm:justify-between">
-          <p>© {new Date().getFullYear()} {business.name} (AZ {business.rocLicense}). All rights reserved.</p>
-          <p>Serving Mesa, Phoenix, Chandler, Gilbert, Tempe, Scottsdale, Glendale, Queen Creek & the East Valley.</p>
+          <p>
+            © {new Date().getFullYear()} {business.name} (AZ {business.rocLicense}). All rights
+            reserved.
+          </p>
+          <p>
+            Serving Mesa, Phoenix, Chandler, Gilbert, Tempe, Scottsdale, Glendale, Queen Creek & the
+            East Valley.
+          </p>
         </div>
       </div>
     </footer>

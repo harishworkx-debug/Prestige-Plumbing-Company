@@ -71,12 +71,12 @@ const coreServices: Service[] = [
     name: "Emergency Plumbing",
     h1: "Emergency Plumbing in Mesa, AZ",
     tagline: "Rapid 24/7 emergency dispatch across Mesa and the East Valley by licensed licensed master plumbers",
-    metaTitle: "Emergency Plumber in Mesa, AZ | Plumbing Company Mesa",
+    metaTitle: "Emergency Plumber in Mesa, AZ | Prestige Plumbing Company",
     metaDescription: "Need emergency plumbing help in Mesa, AZ? Learn what to do about burst pipes, active leaks, overflowing toilets and sewer backups, and request service.",
     image: "emergencyPlumbing",
     intro: [
       "Unexpected plumbing problems can interrupt your day and put your Mesa home at risk of water damage. A burst pipe, overflowing toilet, leaking water heater or backed-up sewer drain may need prompt attention to prevent the problem from getting worse.",
-      "Plumbing Company Mesa helps Mesa homeowners explore plumbing assistance for urgent leaks, drainage problems and other plumbing failures. The right response depends on where the problem starts, how severe it is and whether water or wastewater is actively affecting your home.",
+      "Prestige Plumbing Company helps Mesa homeowners explore plumbing assistance for urgent leaks, drainage problems and other plumbing failures. The right response depends on where the problem starts, how severe it is and whether water or wastewater is actively affecting your home.",
       "Whether you have discovered water under a sink or several drains have stopped working, identifying the source of the problem is the first step toward choosing an appropriate repair.",
     ],
     benefits: [
@@ -115,7 +115,7 @@ const coreServices: Service[] = [
         heading: "Important Safety Warning: Suspected Gas Leaks",
         body: [
           "If the issue involves a suspected natural gas leak, leave the area immediately and call 911 and your gas utility (Southwest Gas) from a safe location. Do not operate electrical switches or use a phone near the suspected leak.",
-          "Once the utility or fire department has secured the perimeter, Plumbing Company Mesa  provides certified gas pipe leak location, mechanical pressure testing, and permanent code-compliant gas line repairs.",
+          "Once the utility or fire department has secured the perimeter, Prestige Plumbing Company  provides certified gas pipe leak location, mechanical pressure testing, and permanent code-compliant gas line repairs.",
         ],
       },
       {
@@ -162,7 +162,7 @@ const coreServices: Service[] = [
       challenge: "A pressurized 1-inch copper main supply line ruptured under 90 PSI municipal pressure at 11:30 PM, flooding the front garage and threatening interior drywall.",
       solution: "Jesse arrived in 32 minutes, guided the homeowner through isolation, excavated the ruptured copper fitting, and installed a heavy-duty brass coupling and expansion loop.",
       outcome: "Water service was safely restored by 1:15 AM with full static pressure test passing at 68 PSI. Zero interior drywall damage occurred.",
-      testimonialSnippet: "Plumbing Company Mesa responded when other companies went to voicemail. Jesse was calm, skilled, and charged exactly what was quoted over the phone.",
+      testimonialSnippet: "Prestige Plumbing Company responded when other companies went to voicemail. Jesse was calm, skilled, and charged exactly what was quoted over the phone.",
       customerName: "Marcus D.",
     },
     stepsHeading: "Our Plumbing Assessment Process",
@@ -207,8 +207,8 @@ const coreServices: Service[] = [
         a: "Not necessarily. The outcome depends on the failure, access to the damaged components, required parts and whether additional repairs are needed.",
       },
       {
-        q: "Does Plumbing Company Mesa provide 24-hour emergency service?",
-        a: "Plumbing Company Mesa provides emergency plumbing response across Mesa and the East Valley. Please call our direct line at (480) 681-3808 to confirm current service availability and estimated dispatch time for your specific address.",
+        q: "Does Prestige Plumbing Company provide 24-hour emergency service?",
+        a: "Prestige Plumbing Company provides emergency plumbing response across Mesa and the East Valley. Please call our direct line at (480) 885-4724 to confirm current service availability and estimated dispatch time for your specific address.",
       },
     ],
     related: [
@@ -248,12 +248,12 @@ const coreServices: Service[] = [
     name: "Water Heater Services",
     h1: "Water Heater Repair and Replacement in Mesa, AZ",
     tagline: "Expert diagnosis, tank replacement, and Navien tankless conversions backed by comprehensive warranties",
-    metaTitle: "Water Heater Repair & Replacement in Mesa, AZ | Plumbing Company Mesa",
-    metaDescription: "Water heater repair and replacement in Mesa, AZ. Tank & tankless water heater installation, hard water flush & upfront estimates. Call (480) 681-3808.",
+    metaTitle: "Water Heater Repair & Replacement in Mesa, AZ | Prestige Plumbing Company",
+    metaDescription: "Water heater repair and replacement in Mesa, AZ. Tank & tankless water heater installation, hard water flush & upfront estimates. Call (480) 885-4724.",
     image: "waterHeaters",
     intro: [
       "Reliable hot water makes everyday tasks easier, from taking a shower to washing dishes and doing laundry. When a water heater stops producing hot water, leaks or struggles to meet household demand, it is important to find out what is causing the problem.",
-      "Plumbing Company Mesa helps Mesa homeowners explore water heater service options for traditional storage-tank systems and tankless units. Depending on the equipment and the symptoms, the right solution may involve repairing a component, correcting a connection issue, servicing the system or replacing an aging unit.",
+      "Prestige Plumbing Company helps Mesa homeowners explore water heater service options for traditional storage-tank systems and tankless units. Depending on the equipment and the symptoms, the right solution may involve repairing a component, correcting a connection issue, servicing the system or replacing an aging unit.",
       "The best next step depends on the water heater's condition, available fuel or electrical supply, installation requirements and the household's hot water needs.",
     ],
     benefits: [
@@ -420,12 +420,12 @@ const coreServices: Service[] = [
     name: "Drain & Sewer Services",
     h1: "Drain Cleaning and Sewer Repair in Mesa, AZ",
     tagline: "Motorized cabling, high-pressure hydro jetting, and HD sewer camera inspections in Mesa, AZ",
-    metaTitle: "Drain Cleaning & Sewer Repair in Mesa, AZ | Plumbing Company Mesa",
+    metaTitle: "Drain Cleaning & Sewer Repair in Mesa, AZ | Prestige Plumbing Company",
     metaDescription: "Looking for drain cleaning in Mesa, AZ? Learn about clogged sinks, slow drains, sewer backups, drain inspections and sewer line repair options.",
     image: "drainAndSewer",
     intro: [
       "Slow drains, recurring clogs and sewer backups can interfere with daily life and may indicate a problem deeper in the drainage system. Identifying the location and cause of a blockage helps determine the most appropriate way to restore drainage.",
-      "Plumbing Company Mesa helps Mesa homeowners explore plumbing service options for clogged sinks, shower drains, toilet drainage problems and sewer line concerns. Some blockages are limited to one fixture, while others affect multiple drains and require a more detailed investigation.",
+      "Prestige Plumbing Company helps Mesa homeowners explore plumbing service options for clogged sinks, shower drains, toilet drainage problems and sewer line concerns. Some blockages are limited to one fixture, while others affect multiple drains and require a more detailed investigation.",
       "Instead of treating every clog the same way, the objective should be to identify the cause and select a solution suited to the condition of the pipe.",
     ],
     benefits: [
@@ -499,7 +499,7 @@ const coreServices: Service[] = [
       challenge: "An old sewer pipe collapsed beneath the home foundation, leaving the resident with an emergency backup and an unaffordable estimate from another company.",
       solution: "Raul camera-inspected the line, accurately pinpointed the 4-foot collapsed section, saw-cut concrete with dust containment, and replaced it with Schedule 40 PVC.",
       outcome: "Drainage was fully restored in 2 days with an honest, affordable price and spotless clean-up of the home.",
-      testimonialSnippet: "Plumbing Company Mesa came in with an estimate that was fair and thorough. They explained every step and never tried to talk me into anything unnecessary.",
+      testimonialSnippet: "Prestige Plumbing Company came in with an estimate that was fair and thorough. They explained every step and never tried to talk me into anything unnecessary.",
       customerName: "D Chavez",
     },
     steps: [
@@ -560,12 +560,12 @@ const coreServices: Service[] = [
     name: "Leak Detection & Slab Leaks",
     h1: "Acoustic Leak Detection & Slab Leak Repair in Mesa, AZ",
     tagline: "Non-invasive electronic acoustic detection and overhead PEX reroutes by licensed Mesa contractors",
-    metaTitle: "Leak Detection & Slab Leak Repair in Mesa, AZ | Plumbing Company Mesa",
-    metaDescription: "Leak detection and slab leak repair in Mesa, AZ. Non-invasive acoustic line tracing, thermal imaging & overhead PEX reroutes. Call (480) 681-3808 for an estimate.",
+    metaTitle: "Leak Detection & Slab Leak Repair in Mesa, AZ | Prestige Plumbing Company",
+    metaDescription: "Leak detection and slab leak repair in Mesa, AZ. Non-invasive acoustic line tracing, thermal imaging & overhead PEX reroutes. Call (480) 885-4724 for an estimate.",
     image: "leakDetection",
     intro: [
       "A pressurized water leak running continuously beneath your concrete foundation is one of the most destructive plumbing issues an Arizona homeowner can face. Thousands of homes across Mesa, Gilbert, Chandler, and Phoenix built between the 1970s and 2000s feature soft copper supply lines embedded directly into caliche soil beneath concrete slabs. Over time, aggressive mineral friction, soil shifting, and thermal expansion wear pinholes into the copper.",
-      "Plumbing Company Mesa uses cutting-edge non-invasive acoustic listening sensors, digital pressure isolation manifolds, and FLIR thermal infrared imaging to locate hidden slab leaks with pinpoint accuracy—without unnecessary demolition.",
+      "Prestige Plumbing Company uses cutting-edge non-invasive acoustic listening sensors, digital pressure isolation manifolds, and FLIR thermal infrared imaging to locate hidden slab leaks with pinpoint accuracy—without unnecessary demolition.",
       "Once the leak is pinpointed, our licensed licensed master plumbers present clear repair options, specializing in long-term overhead PEX-A attic reroutes that permanently eliminate the compromised line from beneath your foundation.",
     ],
     benefits: [
@@ -697,12 +697,12 @@ const coreServices: Service[] = [
     name: "Repiping & Pipe Repair",
     h1: "Whole-Home Repiping & PEX Replacement in Mesa, AZ",
     tagline: "Replace failing copper, polybutylene, and galvanized pipes with Uponor PEX-A by licensed master plumbers",
-    metaTitle: "Whole-Home Repiping in Mesa, AZ | Plumbing Company Mesa",
-    metaDescription: "Whole-home repiping in Mesa, AZ. Replace aging copper & polybutylene pipes with Uponor PEX-A. 25-yr warranty & upfront pricing. Call (480) 681-3808.",
+    metaTitle: "Whole-Home Repiping in Mesa, AZ | Prestige Plumbing Company",
+    metaDescription: "Whole-home repiping in Mesa, AZ. Replace aging copper & polybutylene pipes with Uponor PEX-A. 25-yr warranty & upfront pricing. Call (480) 885-4724.",
     image: "repiping",
     intro: [
       "Plumbing supply systems have finite lifespans. In the East Valley, homes built prior to 1970 often have galvanized steel pipes that are severely choked with internal rust and mineral scale. Homes constructed from the late 1970s through 1990s frequently contain defective polybutylene (Quest) piping or soft copper lines that suffer from recurring pinhole leaks due to Arizona's aggressive water chemistry.",
-      "When spot repairs become an annual headache, a whole-home repipe is the smartest long-term investment you can make in your property. Plumbing Company Mesa specializes in whole-home repiping using industry-leading Uponor PEX-A expansion piping.",
+      "When spot repairs become an annual headache, a whole-home repipe is the smartest long-term investment you can make in your property. Prestige Plumbing Company specializes in whole-home repiping using industry-leading Uponor PEX-A expansion piping.",
       "Our licensed and bonded licensed master plumbers execute repiping projects with surgical precision, keeping wall openings minimal and ensuring your household has running water at the end of every work day.",
     ],
     benefits: [
@@ -792,7 +792,7 @@ const coreServices: Service[] = [
       { q: "How long does a whole-home repipe take, and will I be without water?", a: "Most residential repiping projects take between 2 to 4 days, depending on home size and number of bathrooms. Crucially, your water is only turned off during active working hours—we always reconnect and test your water system so you have full domestic water every evening." },
       { q: "Why is Uponor PEX-A better than copper in Arizona?", a: "Arizona's municipal water has high total dissolved solids (TDS) and mineral hardness, which corrodes copper pipes and causes pinhole leaks. PEX-A is flexible, completely immune to mineral corrosion, expands without bursting in sudden freezes, and carries a 25-year manufacturer warranty." },
       { q: "Will a whole-home repipe improve my water pressure?", a: "Yes, significantly. If your home has old galvanized steel pipes with heavy internal rust constriction, repiping with smooth-interior PEX-A restores original design volume and balanced water pressure across all fixtures." },
-      { q: "Do you handle city building permits for repiping?", a: "Yes. Plumbing Company Mesa is a fully licensed and insured contractor. We file all required municipal permits with the City of Mesa or your local jurisdiction and coordinate the final building inspector sign-off." },
+      { q: "Do you handle city building permits for repiping?", a: "Yes. Prestige Plumbing Company is a fully licensed and insured contractor. We file all required municipal permits with the City of Mesa or your local jurisdiction and coordinate the final building inspector sign-off." },
     ],
     related: [
       "leak-detection-mesa-az",
@@ -828,12 +828,12 @@ const coreServices: Service[] = [
     name: "Residential Gas Line Services",
     h1: "Gas Line Repair & Appliance Installation in Mesa, AZ",
     tagline: "Licensed gas pipe repair, electronic leak detection, and appliance installation ",
-    metaTitle: "Gas Line Repair & Installation in Mesa, AZ | Plumbing Company Mesa",
-    metaDescription: "Gas line repair and installation in Mesa, AZ. Licensed gas plumbers for leak detection, appliance hookups, fire pits & pool heaters. Call (480) 681-3808.",
+    metaTitle: "Gas Line Repair & Installation in Mesa, AZ | Prestige Plumbing Company",
+    metaDescription: "Gas line repair and installation in Mesa, AZ. Licensed gas plumbers for leak detection, appliance hookups, fire pits & pool heaters. Call (480) 885-4724.",
     image: "gasLine",
     intro: [
       "Natural gas is an efficient, reliable energy source for heating, cooking, and outdoor living in Arizona. However, because natural gas is combustible and pressurized, working on gas piping requires rigorous adherence to Arizona Registrar of Contractors standards and municipal mechanical codes. Faulty pipe joints, undersized sizing, or improper materials pose severe safety hazards.",
-      "Plumbing Company Mesa provides licensed, bonded gas line repair, installation, and leak detection services across Mesa and the East Valley. Whether you need an emergency repair after Southwest Gas has red-tagged your meter, want to route a new gas line for a kitchen range, or are building an outdoor kitchen with fire pits and pool heaters, our master plumbers deliver safe, code-compliant workmanship.",
+      "Prestige Plumbing Company provides licensed, bonded gas line repair, installation, and leak detection services across Mesa and the East Valley. Whether you need an emergency repair after Southwest Gas has red-tagged your meter, want to route a new gas line for a kitchen range, or are building an outdoor kitchen with fire pits and pool heaters, our master plumbers deliver safe, code-compliant workmanship.",
       "We calculate exact BTU appliance demands, use approved black iron, CSST, and underground polyethylene piping, and verify every joint with digital combustible gas detectors and high-pressure manometer testing.",
     ],
     benefits: [
@@ -920,7 +920,7 @@ const coreServices: Service[] = [
       "Never attempt DIY gas line installations; always hire a licensed, bonded ROC contractor",
     ],
     faqs: [
-      { q: "What should I do if Southwest Gas red-tags my gas meter?", a: "Do not attempt to turn the meter back on yourself—it is locked by the utility for safety. Call Plumbing Company Mesa at (480) 681-3808. We will diagnose the leak, perform a pressure decay test, complete the code-compliant repair, pull the necessary city permit, and coordinate with Southwest Gas to get your service re-established quickly." },
+      { q: "What should I do if Southwest Gas red-tags my gas meter?", a: "Do not attempt to turn the meter back on yourself—it is locked by the utility for safety. Call Prestige Plumbing Company at (480) 885-4724. We will diagnose the leak, perform a pressure decay test, complete the code-compliant repair, pull the necessary city permit, and coordinate with Southwest Gas to get your service re-established quickly." },
       { q: "Can you run a new underground gas line to my backyard BBQ or fire pit?", a: "Yes. We install underground medium-density polyethylene (MDPE) gas lines designed specifically for outdoor burial. We pull permits, dig trenches to required code depth, install anodeless steel risers, and install shut-off valves at your appliances." },
       { q: "Why do plumbers test gas lines with compressed air instead of natural gas?", a: "Testing with compressed air or inert nitrogen at 15 PSI allows us to test lines at far higher pressure than normal operating gas pressure (which is under 0.5 PSI). This guarantees that even the most microscopic pinhole or loose fitting will be detected without introducing flammable gas." },
       { q: "Can I convert my electric kitchen range to a natural gas stove?", a: "Yes, provided your home has natural gas service from the street. We calculate your home's total BTU demand, run a dedicated gas line from the manifold or meter into your kitchen, and install a code-compliant shut-off valve and appliance flex connector." },
@@ -959,12 +959,12 @@ const coreServices: Service[] = [
     name: "Bathroom Plumbing",
     h1: "Bathroom Plumbing Repair & Fixture Installation in Mesa, AZ",
     tagline: "Shower valve rebuilds, running toilet repairs, and remodel rough-in plumbing by licensed Mesa plumbers",
-    metaTitle: "Bathroom Plumbing Repair & Installation in Mesa, AZ | Plumbing Company Mesa",
-    metaDescription: "Bathroom plumbing repair in Mesa, AZ. Shower valves, toilet repairs, faucet leaks & bathroom remodel rough-ins by Plumbing Company Mesa. Call (480) 681-3808.",
+    metaTitle: "Bathroom Plumbing Repair & Installation in Mesa, AZ | Prestige Plumbing Company",
+    metaDescription: "Bathroom plumbing repair in Mesa, AZ. Shower valves, toilet repairs, faucet leaks & bathroom remodel rough-ins by Prestige Plumbing Company. Call (480) 885-4724.",
     image: "bathroomPlumbing",
     intro: [
       "The bathroom accounts for over 50% of your household's total daily water consumption. Between high-frequency toilet flushes, hot morning showers, and vanity faucet usage, bathroom fixtures experience heavy mechanical wear. When combined with Mesa's aggressive hard water mineral scaling, rubber seals deteriorate, brass cartridges seize, and hidden supply line leaks develop inside walls.",
-      "Plumbing Company Mesa provides full-service bathroom plumbing repair, fixture replacement, and remodel rough-ins across Mesa and the East Valley. Whether you have a toilet that runs non-stop, a dripping shower valve, or are planning a complete luxury master bathroom renovation, our licensed licensed master plumbers deliver clean, dependable craftsmanship.",
+      "Prestige Plumbing Company provides full-service bathroom plumbing repair, fixture replacement, and remodel rough-ins across Mesa and the East Valley. Whether you have a toilet that runs non-stop, a dripping shower valve, or are planning a complete luxury master bathroom renovation, our licensed licensed master plumbers deliver clean, dependable craftsmanship.",
       "We install commercial-grade components from trusted manufacturers like Kohler, Moen, Delta, and TOTO, ensuring every installation operates smoothly and complies with Arizona plumbing codes.",
     ],
     benefits: [
@@ -1090,12 +1090,12 @@ const coreServices: Service[] = [
     name: "Kitchen Plumbing",
     h1: "Kitchen Plumbing Repair and Installation in Mesa, AZ",
     tagline: "Garbage disposal replacements, kitchen faucet repairs, and under-sink plumbing in Mesa, AZ",
-    metaTitle: "Kitchen Plumbing Repair in Mesa, AZ | Plumbing Company Mesa",
+    metaTitle: "Kitchen Plumbing Repair in Mesa, AZ | Prestige Plumbing Company",
     metaDescription: "Need kitchen plumbing in Mesa, AZ? Explore sink and faucet repairs, garbage disposal problems, dishwasher drain issues and kitchen fixture installation.",
     image: "kitchenPlumbing",
     intro: [
       "A kitchen sink, faucet, garbage disposal and dishwasher all rely on working supply and drainage connections. When one of these components leaks, clogs or stops operating properly, everyday cooking and cleaning can become difficult.",
-      "Plumbing Company Mesa helps Mesa homeowners explore kitchen plumbing service options for sinks, faucets, disposal units, dishwasher connections and related plumbing. The appropriate repair depends on whether the issue originates in the fixture, the appliance connection or the drainage line.",
+      "Prestige Plumbing Company helps Mesa homeowners explore kitchen plumbing service options for sinks, faucets, disposal units, dishwasher connections and related plumbing. The appropriate repair depends on whether the issue originates in the fixture, the appliance connection or the drainage line.",
       "Identifying the source before replacing equipment can help avoid unnecessary expense and repeated problems.",
     ],
     benefits: [
@@ -1245,12 +1245,12 @@ const coreServices: Service[] = [
     name: "Residential Plumbing & Maintenance",
     h1: "Residential Plumbing and Maintenance in Mesa, AZ",
     tagline: "Comprehensive plumbing inspections, water pressure regulation, and water softener care in Mesa, AZ",
-    metaTitle: "Residential Plumber in Mesa, AZ | Plumbing Company Mesa",
+    metaTitle: "Residential Plumber in Mesa, AZ | Prestige Plumbing Company",
     metaDescription: "Need residential plumbing in Mesa, AZ? Explore household plumbing inspections, pipe leaks, low water pressure, fixture repairs and preventive maintenance.",
     image: "residentialPlumbing",
     intro: [
       "A home's plumbing system includes water supply pipes, drains, fixtures, shut-off valves and equipment such as water heaters. A small problem in one component can sometimes indicate a wider issue, which is why understanding the cause matters as much as completing the repair.",
-      "Plumbing Company Mesa helps Mesa homeowners explore residential plumbing services for everyday plumbing problems, fixture repairs, leak concerns and preventive maintenance. Whether you are dealing with a dripping faucet, inconsistent water pressure or several recurring plumbing issues, a systematic assessment can help determine what needs attention.",
+      "Prestige Plumbing Company helps Mesa homeowners explore residential plumbing services for everyday plumbing problems, fixture repairs, leak concerns and preventive maintenance. Whether you are dealing with a dripping faucet, inconsistent water pressure or several recurring plumbing issues, a systematic assessment can help determine what needs attention.",
       "Regular checks of accessible plumbing components may help homeowners notice developing problems before they cause more extensive damage.",
     ],
     benefits: [
@@ -1334,7 +1334,7 @@ const coreServices: Service[] = [
       challenge: "A homeowner suffered ruptured toilet fill valves and noisy water hammer pipes due to municipal water pressure reaching 95 PSI.",
       solution: "Raul installed a 1-inch Zurn Wilkins PRV with brass pressure gauge, tuned line pressure to 65 PSI, and installed a high-efficiency water softener loop.",
       outcome: "Completely eliminated water hammer, protected home appliances, and softened the water across the entire residence.",
-      testimonialSnippet: "Raul explained exactly why our fixtures kept failing. He fixed the root cause instead of just selling us band-aids. Highly recommend Plumbing Company Mesa!",
+      testimonialSnippet: "Raul explained exactly why our fixtures kept failing. He fixed the root cause instead of just selling us band-aids. Highly recommend Prestige Plumbing Company!",
       customerName: "Tom & Linda R.",
     },
     stepsHeading: "What to Expect During a Plumbing Inspection",

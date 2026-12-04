@@ -5,15 +5,18 @@ import { Reveal } from "@/components/Reveal";
 import { CTAButtons, FAQList, MapEmbed, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, faqSchema, abs } from "@/lib/seo";
 
-const title = `Contact Plumbing Company Mesa | Mesa, AZ`;
-const description = `Need a plumber in Mesa, AZ? Contact Plumbing Company Mesa at 1120 E Jarvis Ave for flat-rate estimates and 24/7 emergency service. Call (480) 681-3808.`;
+const title = `Contact Prestige Plumbing Company | Mesa, AZ`;
+const description = `Need a plumber in Mesa, AZ? Contact Prestige Plumbing Company at 1120 E Jarvis Ave for flat-rate estimates and 24/7 emergency service. Call (480) 885-4724.`;
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: meta(title, description, "/contact"),
     links: [{ rel: "canonical", href: abs("/contact") }],
     scripts: [
-      { type: "application/ld+json", children: JSON.stringify(webPageSchema(title, description, "/contact")) },
+      {
+        type: "application/ld+json",
+        children: JSON.stringify(webPageSchema(title, description, "/contact")),
+      },
       { type: "application/ld+json", children: JSON.stringify(faqSchema(homeFaqs.slice(0, 5))) },
       {
         type: "application/ld+json",
@@ -58,7 +61,7 @@ function ContactPage() {
             text="Call, email, or request service online. Our dispatch center is located at 1120 E Jarvis Ave in Mesa, serving homeowners across the East Valley 24 hours a day."
           />
           <div className="mt-8 flex flex-wrap gap-4">
-            <CTAButtons label="Call (480) 681-3808" />
+            <CTAButtons label="Call (480) 885-4724" />
           </div>
         </div>
       </section>
