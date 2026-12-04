@@ -39,6 +39,13 @@ export const localBusinessSchema = {
   email: business.email,
   url: abs("/"),
   hasMap: business.mapLink,
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: business.phoneDisplay,
+    contactType: "customer service",
+    areaServed: "Mesa and the East Valley, Arizona",
+    availableLanguage: "English",
+  },
   priceRange: "$$",
   currenciesAccepted: "USD",
   paymentAccepted: "Cash, Credit Card, Check",
@@ -199,9 +206,11 @@ const defaultKeywords = [
   "Prestige Plumbing Company",
   "plumber Mesa AZ",
   "emergency plumber Mesa AZ",
+  "24 hour plumber Mesa AZ",
   "drain cleaning Mesa AZ",
-  "commercial plumbing Mesa AZ",
   "water heater repair Mesa AZ",
+  "slab leak detection Mesa AZ",
+  "gas line plumber Mesa AZ",
 ];
 
 export const meta = (

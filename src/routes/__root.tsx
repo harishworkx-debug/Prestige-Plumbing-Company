@@ -14,7 +14,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingCTAs } from "@/components/FloatingCTAs";
-import { localBusinessSchema } from "@/lib/seo";
+import { localBusinessSchema, organizationSchema, websiteSchema } from "@/lib/seo";
 import { business } from "@/data/site";
 
 function NotFoundComponent() {
@@ -80,13 +80,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: `${business.name} | Licensed Plumbers in Mesa, AZ` },
       {
         name: "description",
-        content:
-          "Licensed, bonded and insured plumbing contractor serving Mesa & the Phoenix metro. 24/7 emergency plumbing. Call (480) 885-4724.",
+        content: `Licensed, bonded and insured plumbing contractor serving Mesa and the Phoenix metro. 24/7 emergency plumbing, drain cleaning, water heaters and leak repair. Call ${business.phoneDisplay}.`,
       },
       {
         name: "keywords",
         content:
-          "Prestige Plumbing Company, plumber Mesa AZ, emergency plumber Mesa AZ, drain cleaning Mesa AZ, commercial plumbing Mesa AZ, water heater repair Mesa AZ",
+          "Prestige Plumbing Company, plumber Mesa AZ, emergency plumber Mesa AZ, 24 hour plumber Mesa AZ, drain cleaning Mesa AZ, water heater repair Mesa AZ, slab leak detection Mesa AZ, gas line plumber Mesa AZ",
       },
       { name: "author", content: business.name },
       { property: "og:site_name", content: business.name },
@@ -114,7 +113,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.png", type: "image/png" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
     ],
-    scripts: [{ type: "application/ld+json", children: JSON.stringify(localBusinessSchema) }],
+    scripts: [
+      { type: "application/ld+json", children: JSON.stringify(localBusinessSchema) },
+      { type: "application/ld+json", children: JSON.stringify(organizationSchema) },
+      { type: "application/ld+json", children: JSON.stringify(websiteSchema) },
+    ],
   }),
   shellComponent: RootShell,
   component: RootComponent,
