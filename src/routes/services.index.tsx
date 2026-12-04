@@ -83,7 +83,9 @@ function ServicesIndex() {
                           {s.name}
                         </Link>
                       </h2>
-                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.tagline}</p>
+                      <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                        {s.tagline}
+                      </p>
 
                       {/* SERVICE SCOPE PREVIEW */}
                       <ul className="mt-4 space-y-1.5 border-t border-border/60 pt-3 text-xs text-muted-foreground">
@@ -121,6 +123,28 @@ function ServicesIndex() {
           </div>
 
           <div className="mt-16 rounded-2xl border border-border bg-card p-8 shadow-card">
+            <div className="mb-8 rounded-2xl border border-primary/20 bg-primary/5 p-6">
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.18em] text-primary">
+                    Commercial & Industrial Plumbing
+                  </p>
+                  <h2 className="mt-2 font-display text-2xl font-bold">
+                    Commercial Plumbing Contractor in Mesa, AZ
+                  </h2>
+                  <p className="mt-2 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+                    Explore emergency repairs, commercial drain cleaning, water heaters, gas lines,
+                    tenant improvements and maintenance for Mesa businesses.
+                  </p>
+                </div>
+                <Link
+                  to="/commercial-plumbing-mesa-az"
+                  className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full gradient-brand px-5 py-3 text-sm font-bold text-primary-foreground"
+                >
+                  View commercial services <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
             <h2 className="font-display text-2xl font-bold">Complete Plumbing Capability List</h2>
             <p className="mt-2 text-sm text-muted-foreground">
               If it carries water, waste or gas, we service it.

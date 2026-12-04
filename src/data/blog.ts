@@ -422,7 +422,7 @@ export const posts: Post[] = [
       testimonialSnippet: "Jessie and Raul were great to work with as they had to replace the majority of our gas lines. Professional, honest, on time, and did an awesome job restoring my landscaping.",
       technicalTakeaway: "Underground gas lines must use approved polyethylene pipe with anodeless steel risers—never bury bare black iron directly in corrosive desert soil.",
     },
-    takeaway: "Gas line work must always be performed by licensed, bonded Arizona ROC contractors. Prestige Plumbing Company  provides emergency gas leak repairs, pressure testing, and appliance hookups across Mesa and the Valley. Call (480) 885-4724 immediately.",
+    takeaway: "Gas line work must always be performed by licensed, bonded Arizona ROC contractors. Prestige Plumbing Company provides emergency gas leak repairs, pressure testing, and appliance hookups across Mesa and the Valley. Call (480) 885-4724 immediately.",
   },
   {
     slug: "toilet-repair-guide",

@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as SlugRouteImport } from './routes/$slug'
 import { Route as AboutRouteImport } from './routes/about'
+import { Route as CommercialPlumbingMesaAzRouteImport } from './routes/commercial-plumbing-mesa-az'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as ReviewsRouteImport } from './routes/reviews'
 import { Route as ServiceAreasRouteImport } from './routes/service-areas'
@@ -35,6 +36,12 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CommercialPlumbingMesaAzRoute =
+  CommercialPlumbingMesaAzRouteImport.update({
+    id: '/commercial-plumbing-mesa-az',
+    path: '/commercial-plumbing-mesa-az',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ContactRoute = ContactRouteImport.update({
   id: '/contact',
   path: '/contact',
@@ -75,6 +82,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$slug': typeof SlugRoute
   '/about': typeof AboutRoute
+  '/commercial-plumbing-mesa-az': typeof CommercialPlumbingMesaAzRoute
   '/contact': typeof ContactRoute
   '/reviews': typeof ReviewsRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -87,6 +95,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$slug': typeof SlugRoute
   '/about': typeof AboutRoute
+  '/commercial-plumbing-mesa-az': typeof CommercialPlumbingMesaAzRoute
   '/contact': typeof ContactRoute
   '/reviews': typeof ReviewsRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -100,6 +109,7 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$slug': typeof SlugRoute
   '/about': typeof AboutRoute
+  '/commercial-plumbing-mesa-az': typeof CommercialPlumbingMesaAzRoute
   '/contact': typeof ContactRoute
   '/reviews': typeof ReviewsRoute
   '/service-areas': typeof ServiceAreasRoute
@@ -114,6 +124,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$slug'
     | '/about'
+    | '/commercial-plumbing-mesa-az'
     | '/contact'
     | '/reviews'
     | '/service-areas'
@@ -126,6 +137,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$slug'
     | '/about'
+    | '/commercial-plumbing-mesa-az'
     | '/contact'
     | '/reviews'
     | '/service-areas'
@@ -138,6 +150,7 @@ export interface FileRouteTypes {
     | '/'
     | '/$slug'
     | '/about'
+    | '/commercial-plumbing-mesa-az'
     | '/contact'
     | '/reviews'
     | '/service-areas'
@@ -151,6 +164,7 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   SlugRoute: typeof SlugRoute
   AboutRoute: typeof AboutRoute
+  CommercialPlumbingMesaAzRoute: typeof CommercialPlumbingMesaAzRoute
   ContactRoute: typeof ContactRoute
   ReviewsRoute: typeof ReviewsRoute
   ServiceAreasRoute: typeof ServiceAreasRoute
@@ -181,6 +195,13 @@ declare module '@tanstack/react-router' {
       path: '/about'
       fullPath: '/about'
       preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/commercial-plumbing-mesa-az': {
+      id: '/commercial-plumbing-mesa-az'
+      path: '/commercial-plumbing-mesa-az'
+      fullPath: '/commercial-plumbing-mesa-az'
+      preLoaderRoute: typeof CommercialPlumbingMesaAzRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/contact': {
@@ -239,6 +260,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   SlugRoute: SlugRoute,
   AboutRoute: AboutRoute,
+  CommercialPlumbingMesaAzRoute: CommercialPlumbingMesaAzRoute,
   ContactRoute: ContactRoute,
   ReviewsRoute: ReviewsRoute,
   ServiceAreasRoute: ServiceAreasRoute,

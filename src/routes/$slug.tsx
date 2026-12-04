@@ -1,5 +1,16 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { CheckCircle2, AlertTriangle, Wrench, ShieldCheck, MapPin, DollarSign, Star, FileText, Award, ArrowRight } from "lucide-react";
+import {
+  CheckCircle2,
+  AlertTriangle,
+  Wrench,
+  ShieldCheck,
+  MapPin,
+  DollarSign,
+  Star,
+  FileText,
+  Award,
+  ArrowRight,
+} from "lucide-react";
 import { images } from "@/data/images";
 import { serviceBySlug, services, type Service } from "@/data/services";
 import { areaBySlug, areas, type Area } from "@/data/areas";
@@ -8,9 +19,7 @@ import { Reveal } from "@/components/Reveal";
 import { CTAButtons, CTABand, FAQList, MapEmbed } from "@/components/ui-kit";
 import { meta, faqSchema, serviceSchema, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
-type Resolved =
-  | { kind: "service"; service: Service }
-  | { kind: "area"; area: Area };
+type Resolved = { kind: "service"; service: Service } | { kind: "area"; area: Area };
 
 export const Route = createFileRoute("/$slug")({
   loader: ({ params }): Resolved => {
@@ -27,12 +36,26 @@ export const Route = createFileRoute("/$slug")({
     }
     if (loaderData.kind === "service") {
       const s = loaderData.service;
+      const keywords = [
+        s.name,
+        `${s.name} Mesa AZ`,
+        s.h1,
+        "plumber Mesa AZ",
+        "emergency plumber Mesa AZ",
+        business.name,
+      ];
       return {
-        meta: meta(s.metaTitle, s.metaDescription, path, "article"),
+        meta: meta(s.metaTitle, s.metaDescription, path, "article", keywords),
         links: [{ rel: "canonical", href: abs(path) }],
         scripts: [
-          { type: "application/ld+json", children: JSON.stringify(serviceSchema(s.name, s.metaDescription, path)) },
-          { type: "application/ld+json", children: JSON.stringify(webPageSchema(s.metaTitle, s.metaDescription, path)) },
+          {
+            type: "application/ld+json",
+            children: JSON.stringify(serviceSchema(s.name, s.metaDescription, path)),
+          },
+          {
+            type: "application/ld+json",
+            children: JSON.stringify(webPageSchema(s.metaTitle, s.metaDescription, path)),
+          },
           { type: "application/ld+json", children: JSON.stringify(faqSchema(s.faqs)) },
           {
             type: "application/ld+json",
@@ -48,12 +71,28 @@ export const Route = createFileRoute("/$slug")({
       };
     }
     const a = loaderData.area;
+    const keywords = [
+      `plumber ${a.city} AZ`,
+      `plumbing services ${a.city} AZ`,
+      `emergency plumber ${a.city} AZ`,
+      `licensed plumber in ${a.city} AZ`,
+      "East Valley plumber",
+      business.name,
+    ];
     return {
-      meta: meta(a.metaTitle, a.metaDescription, path),
+      meta: meta(a.metaTitle, a.metaDescription, path, "website", keywords),
       links: [{ rel: "canonical", href: abs(path) }],
       scripts: [
-        { type: "application/ld+json", children: JSON.stringify(serviceSchema("Plumbing Services", a.metaDescription, path, a.city)) },
-        { type: "application/ld+json", children: JSON.stringify(webPageSchema(a.metaTitle, a.metaDescription, path)) },
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(
+            serviceSchema("Plumbing Services", a.metaDescription, path, a.city),
+          ),
+        },
+        {
+          type: "application/ld+json",
+          children: JSON.stringify(webPageSchema(a.metaTitle, a.metaDescription, path)),
+        },
         { type: "application/ld+json", children: JSON.stringify(faqSchema(a.faqs)) },
         {
           type: "application/ld+json",
@@ -101,10 +140,17 @@ function ServicePage({ s }: { s: Service }) {
         />
         <div className="absolute inset-0 gradient-hero-overlay" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 text-secondary-foreground lg:px-8 lg:py-28">
-          <nav aria-label="Breadcrumb" className="text-xs font-semibold text-secondary-foreground/75 flex items-center gap-2">
-            <Link to="/" className="hover:text-white transition-colors">Home</Link>
+          <nav
+            aria-label="Breadcrumb"
+            className="text-xs font-semibold text-secondary-foreground/75 flex items-center gap-2"
+          >
+            <Link to="/" className="hover:text-white transition-colors">
+              Home
+            </Link>
             <span className="text-secondary-foreground/40">&gt;</span>
-            <Link to="/services" className="hover:text-white transition-colors">Services</Link>
+            <Link to="/services" className="hover:text-white transition-colors">
+              Services
+            </Link>
             <span className="text-secondary-foreground/40">&gt;</span>
             <span className="text-white font-bold">{s.name}</span>
           </nav>
@@ -146,7 +192,10 @@ function ServicePage({ s }: { s: Service }) {
               </h2>
               <ul className="mt-6 grid gap-3 sm:grid-cols-2">
                 {s.benefits.map((b) => (
-                  <li key={b} className="flex gap-3 rounded-xl border border-border bg-card p-4 text-sm shadow-card">
+                  <li
+                    key={b}
+                    className="flex gap-3 rounded-xl border border-border bg-card p-4 text-sm shadow-card"
+                  >
                     <CheckCircle2 className="h-5 w-5 shrink-0 text-primary" />
                     {b}
                   </li>
@@ -194,13 +243,19 @@ function ServicePage({ s }: { s: Service }) {
                   {s.diagnosticHeading || "Diagnosis & Repair vs. Replacement Options"}
                 </h2>
                 <p className="mt-2 text-muted-foreground">
-                  We diagnose first with professional diagnostic tools so you understand exactly what failed and have clear choices before any work starts.
+                  We diagnose first with professional diagnostic tools so you understand exactly
+                  what failed and have clear choices before any work starts.
                 </p>
                 <div className="mt-6 grid gap-4">
                   {s.diagnosticOptions.map((opt) => (
-                    <div key={opt.title} className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                    <div
+                      key={opt.title}
+                      className="rounded-2xl border border-border bg-card p-5 shadow-card"
+                    >
                       <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
-                        <h3 className="font-display text-lg font-bold text-foreground">{opt.title}</h3>
+                        <h3 className="font-display text-lg font-bold text-foreground">
+                          {opt.title}
+                        </h3>
                         <span className="inline-block rounded-full bg-primary/10 px-3 py-1 text-xs font-semibold text-primary">
                           {opt.recommendation}
                         </span>
@@ -213,10 +268,15 @@ function ServicePage({ s }: { s: Service }) {
             )}
 
             <Reveal>
-              <h2 className="mt-14 font-display text-3xl font-bold">{s.stepsHeading || "Our Step-by-Step Work Process"}</h2>
+              <h2 className="mt-14 font-display text-3xl font-bold">
+                {s.stepsHeading || "Our Step-by-Step Work Process"}
+              </h2>
               <ol className="mt-6 space-y-4">
                 {s.steps.map((st, i) => (
-                  <li key={st.title} className="flex gap-4 rounded-2xl border border-border bg-card p-5 shadow-card">
+                  <li
+                    key={st.title}
+                    className="flex gap-4 rounded-2xl border border-border bg-card p-5 shadow-card"
+                  >
                     <span className="grid h-10 w-10 shrink-0 place-items-center rounded-xl gradient-brand font-bold text-primary-foreground">
                       {i + 1}
                     </span>
@@ -235,7 +295,9 @@ function ServicePage({ s }: { s: Service }) {
                   <div className="gradient-brand p-6 text-primary-foreground">
                     <div className="flex items-center gap-3">
                       <DollarSign className="h-6 w-6" />
-                      <h2 className="font-display text-2xl font-bold">Upfront Pricing & Estimate Policy</h2>
+                      <h2 className="font-display text-2xl font-bold">
+                        Upfront Pricing & Estimate Policy
+                      </h2>
                     </div>
                     <p className="mt-1 text-sm text-primary-foreground/80">
                       Transparent, honest pricing in writing before any physical work starts.
@@ -244,19 +306,33 @@ function ServicePage({ s }: { s: Service }) {
                   <div className="p-6">
                     <div className="grid gap-4 sm:grid-cols-3">
                       <div className="rounded-xl surface-panel p-4">
-                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">Estimate Type</span>
-                        <p className="mt-1 text-sm font-semibold text-foreground">{s.pricingPolicy.estimateType}</p>
+                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">
+                          Estimate Type
+                        </span>
+                        <p className="mt-1 text-sm font-semibold text-foreground">
+                          {s.pricingPolicy.estimateType}
+                        </p>
                       </div>
                       <div className="rounded-xl surface-panel p-4">
-                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">Pricing Model</span>
-                        <p className="mt-1 text-sm font-semibold text-foreground">{s.pricingPolicy.pricingModel}</p>
+                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">
+                          Pricing Model
+                        </span>
+                        <p className="mt-1 text-sm font-semibold text-foreground">
+                          {s.pricingPolicy.pricingModel}
+                        </p>
                       </div>
                       <div className="rounded-xl surface-panel p-4">
-                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">Warranty Backing</span>
-                        <p className="mt-1 text-sm font-semibold text-foreground">{s.pricingPolicy.warranty}</p>
+                        <span className="text-xs font-bold tracking-wider text-muted-foreground uppercase">
+                          Warranty Backing
+                        </span>
+                        <p className="mt-1 text-sm font-semibold text-foreground">
+                          {s.pricingPolicy.warranty}
+                        </p>
                       </div>
                     </div>
-                    <p className="mt-5 text-sm leading-relaxed text-muted-foreground">{s.pricingPolicy.details}</p>
+                    <p className="mt-5 text-sm leading-relaxed text-muted-foreground">
+                      {s.pricingPolicy.details}
+                    </p>
                   </div>
                 </div>
               </Reveal>
@@ -272,11 +348,14 @@ function ServicePage({ s }: { s: Service }) {
                         Verified Arizona Job Spotlight
                       </span>
                     </div>
-                    <span className="text-xs text-muted-foreground font-medium">{s.caseStudy.location}</span>
+                    <span className="text-xs text-muted-foreground font-medium">
+                      {s.caseStudy.location}
+                    </span>
                   </div>
                   <h3 className="mt-4 font-display text-2xl font-bold">{s.caseStudy.title}</h3>
                   <div className="mt-2 text-xs font-semibold text-muted-foreground">
-                    Lead Technician: <span className="text-foreground">{s.caseStudy.technician}</span>
+                    Lead Technician:{" "}
+                    <span className="text-foreground">{s.caseStudy.technician}</span>
                   </div>
 
                   <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -317,7 +396,9 @@ function ServicePage({ s }: { s: Service }) {
             ))}
 
             <Reveal>
-              <h2 className="mt-14 font-display text-3xl font-bold">{s.maintenanceHeading || "Mesa Homeowner Maintenance Tips"}</h2>
+              <h2 className="mt-14 font-display text-3xl font-bold">
+                {s.maintenanceHeading || "Mesa Homeowner Maintenance Tips"}
+              </h2>
               <ul className="mt-6 space-y-2">
                 {s.maintenance.map((m) => (
                   <li key={m} className="flex gap-3 text-muted-foreground">
@@ -340,7 +421,8 @@ function ServicePage({ s }: { s: Service }) {
             <Reveal>
               <h2 className="mt-14 font-display text-3xl font-bold">Related Plumbing Services</h2>
               <p className="mt-2 text-sm text-muted-foreground">
-                Explore related diagnostic, repair and maintenance services for Mesa and East Valley homeowners:
+                Explore related diagnostic, repair and maintenance services for Mesa and East Valley
+                homeowners:
               </p>
               <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 {internalLinks.map((link) => (
@@ -373,7 +455,8 @@ function ServicePage({ s }: { s: Service }) {
                 We Service {s.name} Across All Valley Cities
               </h2>
               <p className="mt-2 text-muted-foreground text-sm">
-                Our mobile plumbing workshops are centrally dispatched from our shop in Mesa, providing rapid coverage to all neighboring communities:
+                Our mobile plumbing workshops are centrally dispatched from our shop in Mesa,
+                providing rapid coverage to all neighboring communities:
               </p>
               <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-2.5">
                 {areas.map((a) => (
@@ -398,7 +481,8 @@ function ServicePage({ s }: { s: Service }) {
               </span>
               <h3 className="mt-3 font-display text-2xl font-bold">Book {s.name} Today</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Licensed, bonded, and insured plumbing contractors. Flat-rate pricing in writing before work begins, 24/7 emergency dispatch across Mesa and the Valley.
+                Licensed, bonded, and insured plumbing contractors. Flat-rate pricing in writing
+                before work begins, 24/7 emergency dispatch across Mesa and the Valley.
               </p>
               <div className="mt-6 flex flex-col gap-3">
                 <CTAButtons label="Call Now" />
@@ -454,7 +538,10 @@ function AreaPage({ a }: { a: Area }) {
         />
         <div className="absolute inset-0 gradient-hero-overlay" />
         <div className="relative mx-auto max-w-7xl px-4 py-20 text-secondary-foreground lg:px-8 lg:py-28">
-          <nav aria-label="Breadcrumb" className="text-xs font-semibold text-secondary-foreground/70">
+          <nav
+            aria-label="Breadcrumb"
+            className="text-xs font-semibold text-secondary-foreground/70"
+          >
             <Link to="/">Home</Link> / <Link to="/service-areas">Locations</Link> / {a.city}, AZ
           </nav>
           <div className="mt-4 flex flex-wrap gap-2">
@@ -515,11 +602,16 @@ function AreaPage({ a }: { a: Area }) {
                         Verified {a.city} Project Spotlight
                       </span>
                     </div>
-                    <span className="text-xs text-muted-foreground font-medium">{a.projectSpotlight.neighborhood}</span>
+                    <span className="text-xs text-muted-foreground font-medium">
+                      {a.projectSpotlight.neighborhood}
+                    </span>
                   </div>
-                  <h3 className="mt-4 font-display text-2xl font-bold">{a.projectSpotlight.title}</h3>
+                  <h3 className="mt-4 font-display text-2xl font-bold">
+                    {a.projectSpotlight.title}
+                  </h3>
                   <div className="mt-2 text-xs font-semibold text-muted-foreground">
-                    Lead Technician: <span className="text-foreground">{a.projectSpotlight.technician}</span>
+                    Lead Technician:{" "}
+                    <span className="text-foreground">{a.projectSpotlight.technician}</span>
                   </div>
 
                   <div className="mt-5 grid gap-4 sm:grid-cols-2">
@@ -554,7 +646,10 @@ function AreaPage({ a }: { a: Area }) {
               </h2>
               <div className="mt-6 space-y-4">
                 {a.localIssues.map((i) => (
-                  <div key={i.title} className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                  <div
+                    key={i.title}
+                    className="rounded-2xl border border-border bg-card p-5 shadow-card"
+                  >
                     <h3 className="font-display text-lg font-bold">{i.title}</h3>
                     <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{i.text}</p>
                   </div>
@@ -585,7 +680,12 @@ function AreaPage({ a }: { a: Area }) {
                 24/7 Emergency Plumbing in {a.city}
               </h2>
               <p className="mt-5 leading-relaxed text-muted-foreground">
-                Plumbing emergencies don't wait for business hours, and neither do we. Whether you're dealing with a burst pipe, a sewage backup, or a failed water heater in {a.city}, our master plumbers are on-call 24 hours a day, 365 days a year. Dispatched directly from our central shop in Mesa, our fully stocked trucks arrive quickly to isolate the hazard, stop water damage, and complete code-compliant repairs with upfront flat-rate pricing.
+                Plumbing emergencies don't wait for business hours, and neither do we. Whether
+                you're dealing with a burst pipe, a sewage backup, or a failed water heater in{" "}
+                {a.city}, our master plumbers are on-call 24 hours a day, 365 days a year.
+                Dispatched directly from our central shop in Mesa, our fully stocked trucks arrive
+                quickly to isolate the hazard, stop water damage, and complete code-compliant
+                repairs with upfront flat-rate pricing.
               </p>
             </Reveal>
 
@@ -596,7 +696,10 @@ function AreaPage({ a }: { a: Area }) {
                 </h2>
                 <div className="mt-6 grid gap-4 sm:grid-cols-2">
                   {a.reviews.map((r, i) => (
-                    <div key={i} className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                    <div
+                      key={i}
+                      className="rounded-2xl border border-border bg-card p-5 shadow-card"
+                    >
                       <div className="flex gap-1 text-amber-500 mb-3">
                         {[1, 2, 3, 4, 5].map((star) => (
                           <svg key={star} className="h-4 w-4 fill-current" viewBox="0 0 24 24">
@@ -670,7 +773,9 @@ function AreaPage({ a }: { a: Area }) {
             </Reveal>
 
             <Reveal>
-              <h2 className="mt-14 font-display text-3xl font-bold">Nearby Valley Cities We Serve</h2>
+              <h2 className="mt-14 font-display text-3xl font-bold">
+                Nearby Valley Cities We Serve
+              </h2>
               <div className="mt-6 flex flex-wrap gap-2">
                 {nearby.map((o) => (
                   <Link
@@ -697,11 +802,10 @@ function AreaPage({ a }: { a: Area }) {
               <span className="flex items-center gap-2 text-xs font-bold tracking-widest text-primary uppercase">
                 <ShieldCheck className="h-4 w-4" /> 24/7 Dispatch
               </span>
-              <h3 className="mt-3 font-display text-2xl font-bold">
-                Need A Plumber In {a.city}?
-              </h3>
+              <h3 className="mt-3 font-display text-2xl font-bold">Need A Plumber In {a.city}?</h3>
               <p className="mt-2 text-sm text-muted-foreground">
-                Licensed, bonded, and insured master plumbers dispatched across {a.city} and the East Valley, 24 hours a day.
+                Licensed, bonded, and insured master plumbers dispatched across {a.city} and the
+                East Valley, 24 hours a day.
               </p>
               <div className="mt-6">
                 <CTAButtons label="Call Now" />

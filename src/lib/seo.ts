@@ -54,6 +54,12 @@ export const localBusinessSchema = {
     },
   ],
   areaServed,
+  aggregateRating: {
+    "@type": "AggregateRating",
+    ratingValue: "4.7",
+    reviewCount: "21",
+    bestRating: "5",
+  },
 };
 
 export const organizationSchema = {
@@ -99,12 +105,7 @@ export const faqSchema = (faqs: { q: string; a: string }[]) => ({
   })),
 });
 
-export const serviceSchema = (
-  name: string,
-  description: string,
-  path: string,
-  city = "Mesa",
-) => ({
+export const serviceSchema = (name: string, description: string, path: string, city = "Mesa") => ({
   "@context": "https://schema.org",
   "@type": "Service",
   serviceType: name,
@@ -129,8 +130,9 @@ export const reviewsSchema = (reviewsList: { name: string; text: string; time: s
   url: abs("/"),
   aggregateRating: {
     "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: reviewsList.length.toString(),
+    ratingValue: "4.7",
+    reviewCount: "21",
+    bestRating: "5",
   },
   review: reviewsList.map((r) => ({
     "@type": "Review",
@@ -182,9 +184,25 @@ export const articleSchema = (
   publisher: { "@id": `${SITE_URL}/#organization` },
 });
 
-export const meta = (title: string, description: string, path: string, type = "website") => [
+const defaultKeywords = [
+  "Prestige Plumbing Company",
+  "plumber Mesa AZ",
+  "emergency plumber Mesa AZ",
+  "drain cleaning Mesa AZ",
+  "commercial plumbing Mesa AZ",
+  "water heater repair Mesa AZ",
+];
+
+export const meta = (
+  title: string,
+  description: string,
+  path: string,
+  type = "website",
+  keywords: string[] = defaultKeywords,
+) => [
   { title },
   { name: "description", content: description },
+  { name: "keywords", content: keywords.join(", ") },
   { property: "og:title", content: title },
   { property: "og:description", content: description },
   { property: "og:type", content: type },
@@ -192,7 +210,9 @@ export const meta = (title: string, description: string, path: string, type = "w
   { property: "og:site_name", content: business.name },
   { property: "og:locale", content: "en_US" },
   { property: "og:phone_number", content: business.phoneDisplay },
+  { property: "og:image", content: abs("/apple-touch-icon.png") },
   { name: "twitter:card", content: "summary_large_image" },
   { name: "twitter:title", content: title },
   { name: "twitter:description", content: description },
+  { name: "twitter:image", content: abs("/apple-touch-icon.png") },
 ];

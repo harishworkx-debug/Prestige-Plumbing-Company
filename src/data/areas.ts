@@ -33,7 +33,7 @@ export const areas: Area[] = [
     city: "Mesa",
     zips: "85201, 85202, 85203, 85204, 85205, 85206, 85207, 85208, 85209, 85210, 85212, 85213, 85215",
     metaTitle: "Plumber in Mesa, AZ | 24/7 Emergency Plumbing | Prestige Plumbing Company",
-    metaDescription: "Need a plumber in Mesa, AZ? Prestige Plumbing Company  provides 24/7 emergency repairs, water heaters, slab leaks & drains. Call (480) 885-4724.",
+    metaDescription: "Need a plumber in Mesa, AZ? Prestige Plumbing Company provides 24/7 emergency repairs, water heaters, slab leaks & drains. Call (480) 885-4724.",
     headline: "Your Trusted Licensed Plumber in Mesa, AZ (Primary Headquarters)",
     dispatchNote: "Primary Headquarters & Central Warehouse located at 1120 E Jarvis Ave, Mesa, AZ 85204. Immediate 30–45 minute emergency dispatch across all Mesa zip codes.",
     intro: [
@@ -106,7 +106,7 @@ export const areas: Area[] = [
     city: "Gilbert",
     zips: "85233, 85234, 85295, 85296, 85297, 85298",
     metaTitle: "Plumber in Gilbert, AZ | 24/7 Plumbing Service | Prestige Plumbing Company",
-    metaDescription: "Need a plumber in Gilbert, AZ? Prestige Plumbing Company  offers water heater replacement, angle stop upgrades, slab leaks & drains. Call (480) 885-4724.",
+    metaDescription: "Need a plumber in Gilbert, AZ? Prestige Plumbing Company offers water heater replacement, angle stop upgrades, slab leaks & drains. Call (480) 885-4724.",
     headline: "Licensed Plumber in Gilbert, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Mobile workshops dispatched daily from our central Mesa shop (1120 E Jarvis Ave) directly south via Gilbert Rd / Val Vista Dr. Average arrival: 30–45 minutes.",
     intro: [
@@ -323,7 +323,7 @@ export const areas: Area[] = [
     city: "Scottsdale",
     zips: "85250, 85251, 85254, 85255, 85257, 85258, 85259, 85260, 85262",
     metaTitle: "Plumber in Scottsdale, AZ | Licensed Plumbing Service | Prestige Plumbing Company",
-    metaDescription: "Need a plumber in Scottsdale, AZ? Prestige Plumbing Company  specializes in acoustic leak detection, tankless water heaters & luxury fixtures. Call (480) 885-4724.",
+    metaDescription: "Need a plumber in Scottsdale, AZ? Prestige Plumbing Company specializes in acoustic leak detection, tankless water heaters & luxury fixtures. Call (480) 885-4724.",
     headline: "Licensed Plumber in Scottsdale, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Centrally dispatched from our Mesa headquarters north via Loop 101 to Scottsdale. White-glove service with 45–60 minute response time—no fake branch office.",
     intro: [
@@ -396,7 +396,7 @@ export const areas: Area[] = [
     city: "Phoenix",
     zips: "85001, 85003, 85004, 85006, 85008, 85012, 85013, 85016, 85018, 85020, 85022, 85028, 85032, 85044, 85048",
     metaTitle: "Plumber in Phoenix, AZ | 24/7 Plumbing Service | Prestige Plumbing Company",
-    metaDescription: "Need a plumber in Phoenix, AZ? Prestige Plumbing Company  provides sewer camera inspections, water heaters, PRV valves & emergency repairs. Call (480) 885-4724.",
+    metaDescription: "Need a plumber in Phoenix, AZ? Prestige Plumbing Company provides sewer camera inspections, water heaters, PRV valves & emergency repairs. Call (480) 885-4724.",
     headline: "Licensed Plumber in Phoenix, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Dispatched from our Mesa headquarters west via US-60 / I-10 into Phoenix. Serving central historic districts, Arcadia, Biltmore, and north Phoenix (45–60 mins).",
     intro: [

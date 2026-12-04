@@ -83,9 +83,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Licensed, bonded and insured plumbing contractor serving Mesa & the Phoenix metro. 24/7 emergency plumbing. Call (480) 885-4724.",
       },
+      {
+        name: "keywords",
+        content:
+          "Prestige Plumbing Company, plumber Mesa AZ, emergency plumber Mesa AZ, drain cleaning Mesa AZ, commercial plumbing Mesa AZ, water heater repair Mesa AZ",
+      },
       { name: "author", content: business.name },
       { property: "og:site_name", content: business.name },
+      { property: "og:type", content: "website" },
+      { property: "og:url", content: "https://www.prestigeplumbingcompany.com/" },
+      {
+        property: "og:image",
+        content: "https://www.prestigeplumbingcompany.com/apple-touch-icon.png",
+      },
       { name: "twitter:card", content: "summary_large_image" },
+      {
+        name: "twitter:image",
+        content: "https://www.prestigeplumbingcompany.com/apple-touch-icon.png",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },

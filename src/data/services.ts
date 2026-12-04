@@ -69,9 +69,9 @@ const coreServices: Service[] = [
   {
     slug: "emergency-plumbing-mesa-az",
     name: "Emergency Plumbing",
-    h1: "Emergency Plumbing in Mesa, AZ",
-    tagline: "Rapid 24/7 emergency dispatch across Mesa and the East Valley by licensed licensed master plumbers",
-    metaTitle: "Emergency Plumber in Mesa, AZ | Prestige Plumbing Company",
+    h1: "Emergency Plumber in Mesa, AZ",
+    tagline: "24/7 emergency plumber for burst pipes, sewer backups, leaks and no-hot-water calls in Mesa and the East Valley",
+    metaTitle: "Emergency Plumber Mesa AZ | 24/7 Plumbing | Prestige Plumbing",
     metaDescription: "Need emergency plumbing help in Mesa, AZ? Learn what to do about burst pipes, active leaks, overflowing toilets and sewer backups, and request service.",
     image: "emergencyPlumbing",
     intro: [
@@ -115,7 +115,7 @@ const coreServices: Service[] = [
         heading: "Important Safety Warning: Suspected Gas Leaks",
         body: [
           "If the issue involves a suspected natural gas leak, leave the area immediately and call 911 and your gas utility (Southwest Gas) from a safe location. Do not operate electrical switches or use a phone near the suspected leak.",
-          "Once the utility or fire department has secured the perimeter, Prestige Plumbing Company  provides certified gas pipe leak location, mechanical pressure testing, and permanent code-compliant gas line repairs.",
+          "Once the utility or fire department has secured the perimeter, Prestige Plumbing Company provides certified gas pipe leak location, mechanical pressure testing, and permanent code-compliant gas line repairs.",
         ],
       },
       {
@@ -246,9 +246,9 @@ const coreServices: Service[] = [
   {
     slug: "water-heaters-mesa-az",
     name: "Water Heater Services",
-    h1: "Water Heater Repair and Replacement in Mesa, AZ",
-    tagline: "Expert diagnosis, tank replacement, and Navien tankless conversions backed by comprehensive warranties",
-    metaTitle: "Water Heater Repair & Replacement in Mesa, AZ | Prestige Plumbing Company",
+    h1: "Water Heater Repair & Replacement in Mesa, AZ",
+    tagline: "Water heater repair, replacement and tankless installation for Mesa homes and businesses",
+    metaTitle: "Water Heater Repair Mesa AZ | Replacement & Install",
     metaDescription: "Water heater repair and replacement in Mesa, AZ. Tank & tankless water heater installation, hard water flush & upfront estimates. Call (480) 885-4724.",
     image: "waterHeaters",
     intro: [
@@ -418,9 +418,9 @@ const coreServices: Service[] = [
   {
     slug: "drain-and-sewer-mesa-az",
     name: "Drain & Sewer Services",
-    h1: "Drain Cleaning and Sewer Repair in Mesa, AZ",
+    h1: "Drain Cleaning & Sewer Repair in Mesa, AZ",
     tagline: "Motorized cabling, high-pressure hydro jetting, and HD sewer camera inspections in Mesa, AZ",
-    metaTitle: "Drain Cleaning & Sewer Repair in Mesa, AZ | Prestige Plumbing Company",
+    metaTitle: "Drain Cleaning Mesa AZ | Sewer & Drain Repair",
     metaDescription: "Looking for drain cleaning in Mesa, AZ? Learn about clogged sinks, slow drains, sewer backups, drain inspections and sewer line repair options.",
     image: "drainAndSewer",
     intro: [
@@ -558,9 +558,9 @@ const coreServices: Service[] = [
   {
     slug: "leak-detection-mesa-az",
     name: "Leak Detection & Slab Leaks",
-    h1: "Acoustic Leak Detection & Slab Leak Repair in Mesa, AZ",
+    h1: "Leak Detection & Slab Leak Repair in Mesa, AZ",
     tagline: "Non-invasive electronic acoustic detection and overhead PEX reroutes by licensed Mesa contractors",
-    metaTitle: "Leak Detection & Slab Leak Repair in Mesa, AZ | Prestige Plumbing Company",
+    metaTitle: "Slab Leak Detection Mesa AZ | Leak Repair",
     metaDescription: "Leak detection and slab leak repair in Mesa, AZ. Non-invasive acoustic line tracing, thermal imaging & overhead PEX reroutes. Call (480) 885-4724 for an estimate.",
     image: "leakDetection",
     intro: [
@@ -695,9 +695,9 @@ const coreServices: Service[] = [
   {
     slug: "repiping-mesa-az",
     name: "Repiping & Pipe Repair",
-    h1: "Whole-Home Repiping & PEX Replacement in Mesa, AZ",
+    h1: "Whole-Home Repiping & Pipe Repair in Mesa, AZ",
     tagline: "Replace failing copper, polybutylene, and galvanized pipes with Uponor PEX-A by licensed master plumbers",
-    metaTitle: "Whole-Home Repiping in Mesa, AZ | Prestige Plumbing Company",
+    metaTitle: "Repiping Mesa AZ | Whole-Home PEX Replacement",
     metaDescription: "Whole-home repiping in Mesa, AZ. Replace aging copper & polybutylene pipes with Uponor PEX-A. 25-yr warranty & upfront pricing. Call (480) 885-4724.",
     image: "repiping",
     intro: [
@@ -826,9 +826,9 @@ const coreServices: Service[] = [
   {
     slug: "gas-line-mesa-az",
     name: "Residential Gas Line Services",
-    h1: "Gas Line Repair & Appliance Installation in Mesa, AZ",
+    h1: "Gas Line Repair & Installation in Mesa, AZ",
     tagline: "Licensed gas pipe repair, electronic leak detection, and appliance installation ",
-    metaTitle: "Gas Line Repair & Installation in Mesa, AZ | Prestige Plumbing Company",
+    metaTitle: "Gas Line Repair Mesa AZ | Installation & Leak Service",
     metaDescription: "Gas line repair and installation in Mesa, AZ. Licensed gas plumbers for leak detection, appliance hookups, fire pits & pool heaters. Call (480) 885-4724.",
     image: "gasLine",
     intro: [

@@ -9,7 +9,7 @@ export const Route = createFileRoute("/sitemap.xml")({
   server: {
     handlers: {
       GET: async () => {
-        const currentDate = "2026-10-20";
+        const currentDate = new Date().toISOString().slice(0, 10);
 
         const entries: { path: string; lastmod: string }[] = [
           { path: "/", lastmod: currentDate },
@@ -18,6 +18,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/about", lastmod: currentDate },
           { path: "/reviews", lastmod: currentDate },
           { path: "/contact", lastmod: currentDate },
+          { path: "/commercial-plumbing-mesa-az", lastmod: currentDate },
           { path: "/blog", lastmod: currentDate },
           ...posts.map((p) => ({ path: `/blog/${p.slug}`, lastmod: p.date || currentDate })),
           ...services.map((s) => ({ path: `/${s.slug}`, lastmod: currentDate })),
@@ -39,7 +40,10 @@ export const Route = createFileRoute("/sitemap.xml")({
         ].join("\n");
 
         return new Response(xml, {
-          headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" },
+          headers: {
+            "Content-Type": "application/xml; charset=utf-8",
+            "Cache-Control": "public, max-age=3600",
+          },
         });
       },
     },
