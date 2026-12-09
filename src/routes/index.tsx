@@ -13,8 +13,8 @@ import { abs, faqSchema, meta, breadcrumbSchema, reviewsSchema } from "@/lib/seo
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: meta(
-      `Plumber in Mesa, AZ | 24/7 Emergency Plumbing | Prestige Plumbing Company`,
-      `Need a licensed plumber in Mesa, AZ? Prestige Plumbing Company provides 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 885-4724.`,
+      `Plumbing Company in Mesa, AZ | Prestige Plumbing`,
+      `Need a licensed plumber in Mesa, AZ? ${business.name} provides 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 885-4724.`,
       "/",
     ),
     links: [{ rel: "canonical", href: abs("/") }],
@@ -56,7 +56,7 @@ function Home() {
               Insured
             </span>
             <h1 className="mt-6 font-display text-4xl leading-[1.05] font-bold sm:text-5xl lg:text-6xl">
-              Mesa's Trusted Family-Owned Plumbing Contractor
+              Mesa's Trusted Family-Owned Plumbing Company
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-secondary-foreground/80">
               Expert residential and commercial plumbing by master technicians based at 1120 E
@@ -199,6 +199,23 @@ function Home() {
               </Reveal>
             ))}
           </div>
+          <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-primary/20 bg-primary/5 p-6">
+            <div>
+              <h3 className="font-display text-lg font-bold text-foreground">
+                Need Commercial or Industrial Plumbing in Mesa?
+              </h3>
+              <p className="mt-1 text-sm text-muted-foreground">
+                We support offices, restaurants, warehouses, and property managers across the East
+                Valley with 24/7 commercial plumbing, hydro jetting, and preventative maintenance.
+              </p>
+            </div>
+            <Link
+              to="/commercial-plumbing-mesa-az"
+              className="inline-flex items-center gap-2 rounded-full gradient-brand px-6 py-3 text-sm font-bold text-primary-foreground shadow-card transition-transform hover:scale-105"
+            >
+              Commercial Plumbing <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -311,6 +328,23 @@ function Home() {
                 </Link>
               </Reveal>
             ))}
+          </div>
+          <div className="mt-10 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-primary/20 bg-primary/5 p-6">
+            <div>
+              <h3 className="font-display text-lg font-bold text-foreground">
+                Need Commercial or Industrial Plumbing in Mesa?
+              </h3>
+              <p className="mt-1 text-sm text-muted-foreground">
+                We support offices, restaurants, warehouses, and property managers across the East
+                Valley with 24/7 commercial plumbing, hydro jetting, and preventative maintenance.
+              </p>
+            </div>
+            <Link
+              to="/commercial-plumbing-mesa-az"
+              className="inline-flex items-center gap-2 rounded-full gradient-brand px-6 py-3 text-sm font-bold text-primary-foreground shadow-card transition-transform hover:scale-105"
+            >
+              Commercial Plumbing <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>

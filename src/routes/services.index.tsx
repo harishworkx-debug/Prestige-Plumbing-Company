@@ -10,8 +10,8 @@ import { meta, breadcrumbSchema, abs } from "@/lib/seo";
 export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: meta(
-      `Plumbing Services Mesa AZ | Licensed Contractor | ${business.name}`,
-      `Full-service plumbing in Mesa & Phoenix: emergency plumbing, water heaters, drain cleaning, hydro jetting, leak detection, gas lines & repiping by ${business.name}. Call ${business.phoneDisplay}.`,
+      `Plumbing Services in Mesa, AZ | Prestige Plumbing`,
+      `Full-service plumbing in Mesa & East Valley: emergency repairs, water heaters, drain cleaning, hydro jetting, slab leaks, gas lines & repiping. Call ${business.phoneDisplay}.`,
       "/services",
     ),
     links: [{ rel: "canonical", href: abs("/services") }],
@@ -36,9 +36,10 @@ function ServicesIndex() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
+            as="h1"
             eyebrow="Our Plumbing Services"
             center={false}
-            title="Complete Plumbing Solutions for Mesa & East Valley Homes"
+            title="Complete Plumbing Services in Mesa & the East Valley"
             text={`${business.name} delivers master plumbing craftsmanship with full licensing, bonding, and insurance. Whatever the fixture, pipe, drain, or gas line, our licensed technicians provide upfront flat-rate pricing in writing and documented workmanship warranties.`}
           />
 

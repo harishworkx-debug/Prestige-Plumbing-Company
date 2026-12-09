@@ -41,18 +41,21 @@ export function SectionHeading({
   title,
   text,
   center = true,
+  as = "h2",
 }: {
   eyebrow?: string;
   title: string;
   text?: string;
   center?: boolean;
+  as?: "h1" | "h2";
 }) {
+  const HeadingTag = as;
   return (
     <div className={center ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       {eyebrow && (
         <span className="text-xs font-bold tracking-[0.22em] text-primary uppercase">{eyebrow}</span>
       )}
-      <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">{title}</h2>
+      <HeadingTag className="mt-3 font-display text-3xl font-bold sm:text-4xl">{title}</HeadingTag>
       {text && <p className="mt-4 leading-relaxed text-muted-foreground">{text}</p>}
     </div>
   );

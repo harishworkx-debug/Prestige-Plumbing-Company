@@ -29,9 +29,9 @@ export const posts: Post[] = [
   {
     slug: "signs-you-need-drain-cleaning",
     title: "7 Signs You Need Professional Drain Cleaning in Mesa, AZ",
-    metaTitle: "7 Signs You Need Drain Cleaning Mesa AZ | Prestige Plumbing Company",
-    metaDescription: "Slow drains, gurgling toilets, foul odors & recurring clogs are warnings. Learn the 7 signs your Mesa home needs drain cleaning before a sewer backup.",
-    excerpt: "Drains rarely fail without warning. Here are the seven signals East Valley homeowners should never ignore — and what each one actually means inside your pipes.",
+    metaTitle: "7 Signs You Need Drain Cleaning Mesa AZ | Prestige",
+    metaDescription: "Slow drains, gurgling toilets, foul odors & recurring clogs are key signs you need your drains cleaned. Spot sewer warning signs early in Mesa, AZ.",
+    excerpt: "Slow drains, gurgling toilets, and foul odors are early signs you need your drains or sewer cleaned. Learn the 7 warning signs Mesa homeowners should never ignore.",
     author: "Jesse Leyva (Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
     date: "2026-05-12",
@@ -101,8 +101,8 @@ export const posts: Post[] = [
   {
     slug: "why-water-heaters-fail",
     title: "Why Water Heaters Fail in Arizona (And How to Extend Their Lifespan)",
-    metaTitle: "Why Water Heaters Fail Arizona | Hard Water Guide | Prestige Plumbing Company",
-    metaDescription: "Hard water sediment, sacrificial anode rod depletion & high pressure kill Arizona water heaters. Learn why tanks fail and how to double your unit's life.",
+    metaTitle: "Why Water Heaters Fail in Arizona | Hard Water Guide",
+    metaDescription: "Hard water sediment, anode rod depletion & high pressure kill Arizona water heaters. Learn why tanks fail and how to extend your unit's lifespan.",
     excerpt: "Most water heaters in the East Valley fail years before their intended lifespan — almost always due to the same three regional factors. Here is what actually happens inside your tank.",
     author: "Raul (Field Operations & Water Heater Specialist)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -162,8 +162,8 @@ export const posts: Post[] = [
   {
     slug: "how-to-prevent-plumbing-emergencies",
     title: "How to Prevent Catastrophic Plumbing Emergencies in Arizona",
-    metaTitle: "Prevent Plumbing Emergencies Mesa AZ | Prestige Plumbing Company",
-    metaDescription: "Avoid costly burst pipes, slab leaks & sewer backups. Master plumber checklist for protecting your Mesa, AZ home from sudden water damage.",
+    metaTitle: "Prevent Plumbing Emergencies Mesa AZ | Prestige",
+    metaDescription: "Avoid burst pipes, slab leaks & sewer backups. Master plumber checklist for protecting your Mesa, AZ home from sudden water damage.",
     excerpt: "Plumbing emergencies cause billions in property damage every year. Here is the verified prevention checklist used by licensed Arizona master plumbers to safeguard your home.",
     author: "Jesse Leyva (Founder & Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -213,8 +213,8 @@ export const posts: Post[] = [
   {
     slug: "benefits-of-hydro-jetting",
     title: "The Benefits of Hydro Jetting: Why Snaking Isn't Always Enough",
-    metaTitle: "Benefits of Hydro Jetting Mesa AZ | Sewer Cleaning | Prestige Plumbing Company",
-    metaDescription: "Mechanical snakes punch holes, but 4,000 PSI hydro jetting scours away grease, roots & scale. Learn why hydro jetting provides permanent sewer line clearing.",
+    metaTitle: "Benefits of Hydro Jetting Mesa AZ | Sewer Cleaning",
+    metaDescription: "Snakes punch holes, while 4,000 PSI hydro jetting scours grease, roots & scale. Learn why hydro jetting provides lasting sewer line clearing.",
     excerpt: "Traditional drain snakes clear temporary paths, but hydro jetting restores pipes to like-new internal diameter. Here is the technical breakdown of how high-pressure jetting works.",
     author: "Raul (Field Operations Specialist)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -265,8 +265,8 @@ export const posts: Post[] = [
   {
     slug: "common-plumbing-problems-in-mesa",
     title: "Top 5 Plumbing Problems Unique to Mesa, AZ (And What Causes Them)",
-    metaTitle: "Common Plumbing Problems in Mesa AZ | Prestige Plumbing Company",
-    metaDescription: "Mesa's hard water, under-slab copper pinholes, shifting clay soils & high municipal pressure create unique challenges. Learn how local master plumbers solve them.",
+    metaTitle: "Common Plumbing Problems in Mesa AZ | Prestige",
+    metaDescription: "Mesa's hard water, under-slab copper pinholes, caliche soil & high water pressure create unique challenges. See how local plumbers solve them.",
     excerpt: "Arizona desert conditions, regional water chemistry, and local building practices combine to create plumbing issues you won't find in other parts of the country.",
     author: "Jesse Leyva (Founder & Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -323,8 +323,8 @@ export const posts: Post[] = [
   {
     slug: "residential-plumbing-maintenance-tips",
     title: "The Ultimate Arizona Residential Plumbing Maintenance Schedule",
-    metaTitle: "Plumbing Maintenance Checklist Mesa AZ | Prestige Plumbing Company",
-    metaDescription: "Comprehensive seasonal plumbing maintenance checklist for Arizona homeowners. Protect water heaters, PRV valves & sewer lines from costly failures.",
+    metaTitle: "Plumbing Maintenance Checklist Mesa AZ | Prestige",
+    metaDescription: "Seasonal plumbing maintenance checklist for Arizona homeowners. Protect water heaters, PRV valves & sewer lines from costly failures.",
     excerpt: "Preventative plumbing maintenance takes minutes a month but saves thousands of dollars in emergency repairs. Here is your step-by-step Arizona maintenance schedule.",
     author: "Raul (Lead Estimator & Field Operations)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -382,8 +382,8 @@ export const posts: Post[] = [
   {
     slug: "gas-line-safety-guide",
     title: "Arizona Gas Line Safety: Rotten Egg Smells, Utility Red-Tags, and Code Compliance",
-    metaTitle: "Gas Line Safety Guide Mesa AZ | Licensed Gas Plumber | Prestige Plumbing Company",
-    metaDescription: "What to do if you smell natural gas, get red-tagged by Southwest Gas, or need outdoor BBQ/fire pit lines. Licensed Arizona gas plumbing guide.",
+    metaTitle: "Gas Line Safety Guide Mesa AZ | Licensed Plumber",
+    metaDescription: "What to do if you smell natural gas, get red-tagged by Southwest Gas, or need outdoor BBQ/fire pit lines in Mesa, AZ.",
     excerpt: "Natural gas is safe and efficient when properly maintained, but gas leaks require immediate, protocol-driven action. Here is what every Arizona homeowner must know.",
     author: "Jesse Leyva (Founder & Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -427,7 +427,7 @@ export const posts: Post[] = [
   {
     slug: "toilet-repair-guide",
     title: "The Homeowner's Guide to Toilet Repair: Phantom Flushes, Leaks, and Wobbles",
-    metaTitle: "Toilet Repair Guide Mesa AZ | Running Toilet Fix | Prestige Plumbing Company",
+    metaTitle: "Toilet Repair Guide Mesa AZ | Running Toilet Fix",
     metaDescription: "Fix ghost flushing, leaking tank flappers, broken fill valves & wobbly toilet bases. Learn when to DIY and when to call a licensed Mesa plumber.",
     excerpt: "Toilets account for over 30% of total indoor water usage. Here is the diagnostic breakdown of phantom flushes, fill valve failures, and dangerous wax seal leaks.",
     author: "Raul (Field Operations Specialist)",
@@ -471,8 +471,8 @@ export const posts: Post[] = [
   {
     slug: "water-heater-maintenance-checklist",
     title: "Step-by-Step Water Heater Maintenance Checklist for Arizona Homeowners",
-    metaTitle: "Water Heater Maintenance Checklist Mesa AZ | Prestige Plumbing Company",
-    metaDescription: "Step-by-step DIY guide: flushing water heater sediment, testing T&P relief valves, checking anode rods & tankless descaling in Arizona's hard water.",
+    metaTitle: "Water Heater Maintenance Checklist Mesa AZ | Guide",
+    metaDescription: "DIY guide to flushing water heater sediment, testing T&P relief valves, checking anode rods & tankless descaling in Arizona hard water.",
     excerpt: "With Arizona's severe mineral hardness, regular water heater maintenance isn't optional—it's essential to avoid early tank replacement. Here is your step-by-step maintenance guide.",
     author: "Jesse Leyva (Founder & Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -528,8 +528,8 @@ export const posts: Post[] = [
   {
     slug: "how-to-detect-hidden-leaks",
     title: "How to Detect Hidden Plumbing Leaks Behind Walls and Under Concrete Slabs",
-    metaTitle: "Detect Hidden Leaks Mesa AZ | Slab Leak Guide | Prestige Plumbing Company",
-    metaDescription: "Learn how to use your water meter to detect hidden leaks, recognize slab leak symptoms, and understand modern non-invasive acoustic detection technology.",
+    metaTitle: "Detect Hidden Leaks Mesa AZ | Slab Leak Guide",
+    metaDescription: "Use your water meter to detect hidden leaks, spot slab leak symptoms & understand non-invasive acoustic leak detection in Mesa, AZ.",
     excerpt: "Hidden plumbing leaks quietly destroy structural framing, cause mold, and drive water bills through the roof. Here is how to test for leaks and pinpoint them non-invasively.",
     author: "Jesse Leyva (Founder & Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -586,6 +586,142 @@ export const posts: Post[] = [
       technicalTakeaway: "Non-invasive electronic leak detection saves homeowners thousands by eliminating destructive exploratory floor demolition.",
     },
     takeaway: "If you suspect a hidden leak, prompt action prevents catastrophic structural damage. Prestige Plumbing Company provides non-invasive acoustic leak detection and overhead PEX reroutes across Mesa, Gilbert, Chandler, and Phoenix. Call (480) 885-4724 for immediate assistance.",
+  },
+  {
+    slug: "commercial-plumbing-maintenance-mesa-az",
+    title: "Commercial Plumbing Maintenance Checklist for Mesa Properties & Restaurants",
+    metaTitle: "Commercial Plumbing Maintenance Mesa AZ | Prestige",
+    metaDescription: "Prevent downtime for Mesa offices, restaurants & property managers. Commercial drain jetting, water heaters, PVB valves & maintenance tips.",
+    excerpt: "Unplanned plumbing shutdowns cost Mesa businesses revenue and tenant trust. Use this commercial preventative maintenance checklist to protect drains, hot water, and backflow assemblies.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-09",
+    updatedDate: "2026-12-09",
+    readTime: "6 min read",
+    category: "Commercial Plumbing",
+    image: "commercialPlumbing",
+    sections: [
+      {
+        heading: "1. Grease Trap & Commercial Drain Jetting Schedules",
+        body: [
+          "Restaurants, commercial kitchens, and breakrooms accumulate fats, oils, and grease (FOG) far faster than residential lines. Relying on mechanical snaking only punches a temporary hole through buildup.",
+          "Scheduling quarterly or semi-annual 4,000 PSI hydro jetting alongside HD camera inspections clears 100% of pipe wall diameter before a weekend dinner rush backup forces an emergency closure.",
+        ],
+      },
+      {
+        heading: "2. Commercial Water Heaters & Recirculation Loops",
+        body: [
+          "High-demand commercial water heaters in Mesa run continuously in 15–25 GPG hard water. Mineral scale insulates burners, spikes gas/electric bills, and causes premature tank stress.",
+        ],
+        list: [
+          "Flush sediment and inspect burner assemblies every 6 months",
+          "Verify recirculation pump temperatures and check-valve operation",
+          "Inspect boiler/tank pressure gauges and T&P relief valves for weeping",
+        ],
+      },
+      {
+        heading: "3. Pressure Vacuum Breakers (PVB) & Main Shutoff Valves",
+        body: [
+          "Property managers and industrial facilities should verify that main isolation valves, pressure-reducing valves (PRVs), and PVB backflow preventers operate smoothly without freezing or leaking under Mesa's summer heat.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "Preventative Protocol: Mesa Commercial Kitchen & Drain Clearing",
+      scenario: "Commercial kitchens with heavy grease volume frequently experience slow floor drains during peak service hours if lines are only snaked.",
+      resolution: "Scheduling 4,000 PSI hydro jetting paired with an inline camera inspection restores full pipe diameter and documents line condition for property managers.",
+      technicalTakeaway: "Preventative hydro jetting avoids emergency closures and costly after-hours backups.",
+    },
+    takeaway: "Prestige Plumbing Company provides commercial plumbing repairs, hydro jetting, and preventative maintenance contracts across Mesa and the East Valley. Call (480) 885-4724 to schedule a facility walkthrough.",
+  },
+  {
+    slug: "tankless-vs-tank-water-heaters-arizona",
+    title: "Tankless vs. Tank Water Heaters in Mesa, AZ: Hard Water & Sizing Guide",
+    metaTitle: "Tankless vs Tank Water Heaters Mesa AZ | Prestige",
+    metaDescription: "Comparing tankless and standard tank water heaters in Mesa, AZ hard water. Learn gas sizing, descaling costs, lifespan & installation factors.",
+    excerpt: "Thinking about upgrading to a tankless water heater in Mesa? See how Arizona hard water, gas line sizing, and annual descaling compare against traditional storage tanks.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-09",
+    updatedDate: "2026-12-09",
+    readTime: "6 min read",
+    category: "Water Heaters",
+    image: "waterHeaters",
+    sections: [
+      {
+        heading: "1. How Arizona Hard Water Affects Tankless vs. Tank Units",
+        body: [
+          "Mesa municipal water averages 15–25 grains per gallon of hardness. In a tank water heater, calcium settles at the bottom of the tank. In a tankless unit, scale coats the narrow stainless-steel or copper heat exchanger.",
+          "Both systems last significantly longer when paired with annual flushing/descaling—and tankless units require isolation service valves so a licensed plumber can circulate food-grade descaling solution each year.",
+        ],
+      },
+      {
+        heading: "2. Gas Line Sizing & Venting Requirements",
+        body: [
+          "Upgrading from a 40- or 50-gallon gas tank (38,000–40,000 BTU) to a high-efficiency tankless unit (150,000–199,000 BTU) often requires upsizing the gas supply line or dedicated Category III/IV PVC venting.",
+        ],
+      },
+      {
+        heading: "3. Choosing the Right GPM Flow Rate for Your Household",
+        body: [
+          "In the East Valley, incoming ground water is warmer than in northern states, which helps tankless units achieve higher continuous flow rates—typically 8 to 11 GPM for multi-bathroom homes running simultaneous showers and appliances.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "Installation Consideration: Gas & Descaling Valve Sizing in Mesa",
+      scenario: "Homeowners upgrading from a standard 40-gallon tank to a 199,000 BTU tankless unit often have undersized 1/2-inch gas branches.",
+      resolution: "Verifying gas manifold capacity, installing isolation flush valves, and pressure-testing lines to code prevents ignition lockouts and protects the heat exchanger.",
+      technicalTakeaway: "Proper gas sizing and annual hard-water descaling are essential for reliable tankless performance in Arizona.",
+    },
+    takeaway: "Whether you need a same-day tank replacement or a code-compliant tankless water heater installation in Mesa, call Prestige Plumbing Company at (480) 885-4724 for upfront written pricing.",
+  },
+  {
+    slug: "high-water-pressure-prv-valve-mesa-az",
+    title: "High Water Pressure in Mesa Homes: Why PRV Valves Fail and Cause Slab Leaks",
+    metaTitle: "High Water Pressure & PRV Valves Mesa AZ | Prestige",
+    metaDescription: "High water pressure above 80 PSI causes banging pipes, appliance leaks & slab leaks in Mesa, AZ. Learn how PRV valves protect your plumbing.",
+    excerpt: "Municipal water pressure in parts of Mesa and the East Valley frequently spikes above 85 PSI. Learn how a failing pressure-reducing valve (PRV) silently damages pipes and water heaters.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-09",
+    updatedDate: "2026-12-09",
+    readTime: "5 min read",
+    category: "Pipe & Leak Prevention",
+    image: "leakDetection",
+    sections: [
+      {
+        heading: "1. Why Mesa Municipal Pressure Spikes Above 80 PSI",
+        body: [
+          "City water mains deliver high pressure to supply entire neighborhoods and fire hydrants. A residential Pressure Reducing Valve (PRV) near your main shutoff steps that pressure down to a safe 55–70 PSI.",
+        ],
+      },
+      {
+        heading: "2. Warning Signs Your PRV Valve Has Failed",
+        body: [
+          "Most PRVs last 7 to 12 years in Arizona's mineral-rich water. Watch for these warning signs:",
+        ],
+        list: [
+          "Water hammer (loud banging in walls when washing machines or valves shut off)",
+          "Water heater T&P relief valve dripping or weeping on the garage floor",
+          "Toilets running intermittently or supply hoses bulging",
+          "Sudden pinhole leaks in copper piping or under-slab lines",
+        ],
+      },
+      {
+        heading: "3. Pairing a New PRV with a Thermal Expansion Tank",
+        body: [
+          "Installing a new PRV creates a 'closed' plumbing system. Without a properly pressurized thermal expansion tank above your water heater, heating water expands with nowhere to go—pushing pressure back above 100 PSI.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "Diagnostic Protocol: Static Pressure & PRV Testing in East Valley Homes",
+      scenario: "Homes experiencing dripping water heater T&P valves or banging pipes often have static water pressure exceeding 85–100 PSI due to a failed PRV.",
+      resolution: "Measuring static and dynamic pressure at an exterior hose bibb and replacing the failed PRV alongside a calibrated thermal expansion tank restores safe 55–65 PSI operation.",
+      technicalTakeaway: "Maintaining regulated water pressure protects water heaters, supply lines, and under-slab copper piping.",
+    },
+    takeaway: "Notice high water pressure or banging pipes in Mesa, Gilbert, or Chandler? Call Prestige Plumbing Company at (480) 885-4724 for an accurate static pressure test and PRV replacement.",
   },
 ];
 

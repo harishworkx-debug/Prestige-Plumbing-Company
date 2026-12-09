@@ -5,8 +5,8 @@ import { CTAButtons, CTABand, FAQList, SectionHeading } from "@/components/ui-ki
 import { abs, breadcrumbSchema, faqSchema, meta, serviceSchema, webPageSchema } from "@/lib/seo";
 
 const path = "/commercial-plumbing-mesa-az";
-const title = `Commercial Plumber in Mesa, AZ | ${business.name}`;
-const description = `Commercial plumber in Mesa, AZ for drains, water heaters, gas lines, repairs and maintenance. Call ${business.phoneDisplay}.`;
+const title = `Commercial Plumber & Contractor Mesa AZ | Prestige`;
+const description = `Commercial & industrial plumbing in Mesa, AZ. 24/7 emergency repairs, hydro jetting, restaurants, water heaters & maintenance. Call ${business.phoneDisplay}.`;
 const keywords = [
   "commercial plumber Mesa AZ",
   "commercial plumbing contractor Mesa",
@@ -187,6 +187,67 @@ function CommercialPlumbingPage() {
                 </li>
               ))}
             </ul>
+
+            <h3 className="mt-12 font-display text-2xl font-bold">
+              Commercial &amp; Industrial Facilities We Serve
+            </h3>
+            <div className="mt-5 grid gap-4 sm:grid-cols-2">
+              <div className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                <h4 className="font-display text-lg font-bold">Restaurants &amp; Food Service</h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  High-pressure 4,000 PSI hydro jetting for kitchen grease lines, floor drains,
+                  commercial disposals, and high-recovery hot water systems that keep health
+                  inspections and service uninterrupted.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                <h4 className="font-display text-lg font-bold">Industrial &amp; Warehouse</h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Heavy-duty main sewer clearing, pressure vacuum breaker (PVB) and shutoff valve
+                  replacements, compressed-air/water piping repairs, and rapid leak isolation for
+                  Mesa industrial corridors.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                <h4 className="font-display text-lg font-bold">Property Management &amp; HOAs</h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Preventative maintenance contracts, multi-unit drain camera inspections, slab leak
+                  pinpointing, and photo-documented flat-rate estimates for East Valley property
+                  managers.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-border bg-card p-5 shadow-card">
+                <h4 className="font-display text-lg font-bold">Offices, Retail &amp; Medical</h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  Discreet after-hours or same-day repairs for commercial restrooms, flushometers,
+                  breakroom sinks, pressure regulators, and tenant improvement plumbing upgrades.
+                </p>
+              </div>
+            </div>
+
+            <h3 className="mt-12 font-display text-2xl font-bold">
+              Related Commercial &amp; East Valley Plumbing Resources
+            </h3>
+            <div className="mt-4 flex flex-wrap gap-2">
+              {[
+                { label: "Commercial Drain & Hydro Jetting", to: "/drain-and-sewer-mesa-az" },
+                { label: "Commercial Water Heaters", to: "/water-heaters-mesa-az" },
+                { label: "Commercial Gas Line Service", to: "/gas-line-mesa-az" },
+                { label: "Acoustic Leak Detection", to: "/leak-detection-mesa-az" },
+                { label: "Ahwatukee Commercial Plumbing", to: "/plumber-ahwatukee-az" },
+                { label: "Chandler Plumbing", to: "/plumber-chandler-az" },
+                { label: "Gilbert Plumbing", to: "/plumber-gilbert-az" },
+                { label: "Tempe Plumbing", to: "/plumber-tempe-az" },
+              ].map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="rounded-full border border-border bg-card px-4 py-2 text-xs font-semibold text-muted-foreground hover:border-primary hover:text-primary"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
           </div>
           <aside className="rounded-2xl border border-border bg-card p-6 shadow-float">
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary">

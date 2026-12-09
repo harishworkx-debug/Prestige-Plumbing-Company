@@ -26,7 +26,7 @@ import { Reveal } from "@/components/Reveal";
 import { CTABand, CTAButtons, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
-const title = `About ${business.name} | Licensed Plumbing Contractor in Mesa, AZ`;
+const title = `About Prestige Plumbing Company | Mesa, AZ Plumbers`;
 const description = `${business.name} is a family-owned plumbing contractor in Mesa, AZ. Master plumbers, upfront flat-rate pricing, and 24/7 emergency service. Call ${business.phoneDisplay}.`;
 
 export const Route = createFileRoute("/about")({
@@ -59,9 +59,10 @@ function AboutPage() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
+            as="h1"
             eyebrow="About Us"
             center={false}
-            title="A Trusted Family-Owned Plumbing Contractor"
+            title={`About ${business.name} in Mesa, AZ`}
             text={`${business.name} is a fully licensed, bonded, and insured plumbing contractor delivering expert residential and commercial plumbing across Mesa and the Phoenix East Valley.`}
           />
 

@@ -9,20 +9,23 @@ export const Route = createFileRoute("/sitemap.xml")({
   server: {
     handlers: {
       GET: async () => {
-        const currentDate = new Date().toISOString().slice(0, 10);
+        const staticLastMod = "2026-12-09";
 
         const entries: { path: string; lastmod: string }[] = [
-          { path: "/", lastmod: currentDate },
-          { path: "/services", lastmod: currentDate },
-          { path: "/service-areas", lastmod: currentDate },
-          { path: "/about", lastmod: currentDate },
-          { path: "/reviews", lastmod: currentDate },
-          { path: "/contact", lastmod: currentDate },
-          { path: "/commercial-plumbing-mesa-az", lastmod: currentDate },
-          { path: "/blog", lastmod: currentDate },
-          ...posts.map((p) => ({ path: `/blog/${p.slug}`, lastmod: p.date || currentDate })),
-          ...services.map((s) => ({ path: `/${s.slug}`, lastmod: currentDate })),
-          ...areas.map((a) => ({ path: `/${a.slug}`, lastmod: currentDate })),
+          { path: "/", lastmod: staticLastMod },
+          { path: "/services", lastmod: staticLastMod },
+          { path: "/service-areas", lastmod: staticLastMod },
+          { path: "/about", lastmod: staticLastMod },
+          { path: "/reviews", lastmod: staticLastMod },
+          { path: "/contact", lastmod: staticLastMod },
+          { path: "/commercial-plumbing-mesa-az", lastmod: staticLastMod },
+          { path: "/blog", lastmod: staticLastMod },
+          ...posts.map((p) => ({
+            path: `/blog/${p.slug}`,
+            lastmod: p.updatedDate || p.date || staticLastMod,
+          })),
+          ...services.map((s) => ({ path: `/${s.slug}`, lastmod: staticLastMod })),
+          ...areas.map((a) => ({ path: `/${a.slug}`, lastmod: staticLastMod })),
         ];
 
         const xml = [

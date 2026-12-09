@@ -1,12 +1,12 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { Phone, Mail, MapPin, Clock, ShieldCheck } from "lucide-react";
 import { business, homeFaqs } from "@/data/site";
 import { Reveal } from "@/components/Reveal";
 import { CTAButtons, FAQList, MapEmbed, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, faqSchema, abs } from "@/lib/seo";
 
-const title = `Contact Prestige Plumbing Company | Mesa, AZ`;
-const description = `Need a plumber in Mesa, AZ? Contact Prestige Plumbing Company at 1120 E Jarvis Ave for flat-rate estimates and 24/7 emergency service. Call (480) 885-4724.`;
+const title = `Contact Prestige Plumbing | 24/7 Mesa Plumber`;
+const description = `Need a plumber in Mesa, AZ? Contact ${business.name} at 1120 E Jarvis Ave for upfront estimates and 24/7 emergency service. Call (480) 885-4724.`;
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
@@ -55,13 +55,32 @@ function ContactPage() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
+            as="h1"
             eyebrow="Contact Us"
             center={false}
             title={`Contact ${business.name} in Mesa, AZ`}
             text="Call, email, or request service online. Our dispatch center is located at 1120 E Jarvis Ave in Mesa, serving homeowners across the East Valley 24 hours a day."
           />
-          <div className="mt-8 flex flex-wrap gap-4">
+          <div className="mt-8 flex flex-wrap items-center gap-4">
             <CTAButtons label="Call (480) 885-4724" />
+            <Link
+              to="/services"
+              className="rounded-full border border-border bg-card px-5 py-3 text-sm font-semibold hover:border-primary hover:text-primary"
+            >
+              Residential Services
+            </Link>
+            <Link
+              to="/commercial-plumbing-mesa-az"
+              className="rounded-full border border-border bg-card px-5 py-3 text-sm font-semibold hover:border-primary hover:text-primary"
+            >
+              Commercial Plumbing
+            </Link>
+            <Link
+              to="/service-areas"
+              className="rounded-full border border-border bg-card px-5 py-3 text-sm font-semibold hover:border-primary hover:text-primary"
+            >
+              East Valley Service Areas
+            </Link>
           </div>
         </div>
       </section>

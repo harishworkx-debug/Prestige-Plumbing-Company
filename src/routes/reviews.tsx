@@ -5,8 +5,8 @@ import { testimonials, business } from "@/data/site";
 import { CTABand, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, reviewsSchema, abs } from "@/lib/seo";
 
-const title = `Verified Customer Reviews | ${business.name} Mesa, AZ`;
-const description = `Read authentic customer reviews for ${business.name} in Mesa, AZ. 4.7★ Google rating for gas lines, water heaters, and 24/7 plumbing repairs.`;
+const title = `Customer Reviews | Prestige Plumbing Company Mesa AZ`;
+const description = `Read verified customer reviews for ${business.name} in Mesa, AZ. 4.7★ Google rating for gas lines, water heaters, and 24/7 plumbing repairs.`;
 
 export const Route = createFileRoute("/reviews")({
   head: () => ({
@@ -38,10 +38,11 @@ function ReviewsPage() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
-            eyebrow="Imported Google Review Excerpts"
+            as="h1"
+            eyebrow="Verified Customer Feedback"
             center={false}
-            title={`Real Reviews for ${business.name}`}
-            text={`The 21 review entries below were imported from the supplied Google review export, preserving the original wording and sentiment, including the negative review.`}
+            title={`Customer Reviews for ${business.name}`}
+            text={`Read authentic feedback from homeowners and property managers across Mesa and the East Valley for water heaters, gas lines, drain cleaning, and 24/7 emergency plumbing.`}
           />
 
           {/* VERIFIED RATING SUMMARY BANNER */}

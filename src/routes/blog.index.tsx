@@ -7,8 +7,8 @@ import { Reveal } from "@/components/Reveal";
 import { CTABand, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
-const title = `Plumbing Blog | Guides & Advice From Mesa AZ Plumbers | ${business.name}`;
-const description = `Expert plumbing guides written by licensed Mesa, AZ plumbers at ${business.name}: water heaters, drain cleaning, slab leaks, and gas line safety.`;
+const title = `Arizona Plumbing Guides & Tips | Prestige Plumbing`;
+const description = `Expert plumbing guides by licensed Mesa, AZ plumbers at ${business.name}: water heaters, drain cleaning, slab leaks, and gas line safety.`;
 
 export const Route = createFileRoute("/blog/")({
   head: () => ({
@@ -36,9 +36,10 @@ function BlogIndex() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
+            as="h1"
             eyebrow="Plumbing Blog & Guides"
             center={false}
-            title={`Field-Tested Arizona Plumbing Guides From Licensed Master Plumbers`}
+            title={`Mesa & East Valley Plumbing Guides`}
             text={`Practical, honest advice from Jesse Leyva and our licensed technicians at ${business.name}. Grounded in decades of East Valley residential service calls.`}
           />
         </div>

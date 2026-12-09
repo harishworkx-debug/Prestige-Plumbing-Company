@@ -672,6 +672,12 @@ function AreaPage({ a }: { a: Area }) {
                     {s.name} in {a.city}, AZ
                   </Link>
                 ))}
+                <Link
+                  to="/commercial-plumbing-mesa-az"
+                  className="rounded-xl border border-primary/30 bg-primary/5 p-4 text-sm font-semibold text-primary shadow-card hover-lift"
+                >
+                  Commercial Plumbing in {a.city}, AZ
+                </Link>
               </div>
             </Reveal>
 

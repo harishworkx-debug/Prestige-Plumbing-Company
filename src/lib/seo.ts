@@ -34,7 +34,7 @@ export const localBusinessSchema = {
   "@type": ["Plumber", "LocalBusiness", "HomeAndConstructionBusiness"],
   "@id": `${SITE_URL}/#localbusiness`,
   name: business.name,
-  image: abs("/favicon.ico"),
+  image: abs("/apple-touch-icon.png"),
   telephone: business.phoneDisplay,
   email: business.email,
   url: abs("/"),
@@ -49,7 +49,7 @@ export const localBusinessSchema = {
   priceRange: "$$",
   currenciesAccepted: "USD",
   paymentAccepted: "Cash, Credit Card, Check",
-  sameAs: socials.map((s) => s.href),
+  ...(socials.length > 0 ? { sameAs: socials.map((s) => s.href) } : {}),
   address: postalAddress,
   geo: { "@type": "GeoCoordinates", latitude: business.lat, longitude: business.lng },
   openingHoursSpecification: [
@@ -61,12 +61,6 @@ export const localBusinessSchema = {
     },
   ],
   areaServed,
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.7",
-    reviewCount: "21",
-    bestRating: "5",
-  },
 };
 
 export const organizationSchema = {
@@ -75,11 +69,11 @@ export const organizationSchema = {
   "@id": `${SITE_URL}/#organization`,
   name: business.name,
   url: abs("/"),
-  logo: abs("/favicon.ico"),
+  logo: abs("/apple-touch-icon.png"),
   telephone: business.phoneDisplay,
   email: business.email,
   address: postalAddress,
-  sameAs: socials.map((s) => s.href),
+  ...(socials.length > 0 ? { sameAs: socials.map((s) => s.href) } : {}),
 };
 
 export const websiteSchema = {
@@ -139,6 +133,7 @@ export const reviewsSchema = (
 ) => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": `${SITE_URL}/#localbusiness`,
   name: business.name,
   telephone: business.phoneDisplay,
   url: abs("/"),

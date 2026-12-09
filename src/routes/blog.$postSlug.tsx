@@ -58,6 +58,21 @@ const postServiceMap: Record<string, { name: string; slug: string; text: string 
     slug: "leak-detection-mesa-az",
     text: "Suspect an underground or slab leak? We locate leaks non-invasively using subterranean acoustic sensors before drilling your concrete.",
   },
+  "commercial-plumbing-maintenance-mesa-az": {
+    name: "Commercial Plumbing Contractor",
+    slug: "commercial-plumbing-mesa-az",
+    text: "Need commercial drain jetting, water heater service, or preventative maintenance for a Mesa business or property? Explore our commercial plumbing services.",
+  },
+  "tankless-vs-tank-water-heaters-arizona": {
+    name: "Water Heater Repair & Installation",
+    slug: "water-heaters-mesa-az",
+    text: "Comparing tank and tankless water heaters for your Mesa home? View our same-day water heater installation and descaling services.",
+  },
+  "high-water-pressure-prv-valve-mesa-az": {
+    name: "Residential Plumbing & PRV Service",
+    slug: "residential-plumbing-mesa-az",
+    text: "Experiencing high water pressure or banging pipes? Learn how our licensed Mesa plumbers test static pressure and replace failing PRV valves.",
+  },
 };
 
 export const Route = createFileRoute("/blog/$postSlug")({

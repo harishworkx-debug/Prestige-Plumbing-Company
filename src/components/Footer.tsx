@@ -50,6 +50,14 @@ export function Footer() {
                 </li>
               ))}
               <li>
+                <Link
+                  to="/commercial-plumbing-mesa-az"
+                  className="transition-colors hover:text-accent"
+                >
+                  Commercial Plumbing
+                </Link>
+              </li>
+              <li>
                 <Link to="/services" className="font-semibold text-accent">
                   View all services →
                 </Link>
@@ -112,6 +120,9 @@ export function Footer() {
                   {n.label}
                 </Link>
               ))}
+              <Link to="/reviews" className="text-secondary-foreground/60 hover:text-accent">
+                Reviews
+              </Link>
             </nav>
           </div>
         </div>

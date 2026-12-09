@@ -71,6 +71,12 @@ export function Navbar() {
                               {service.name}
                             </Link>
                           ))}
+                          <Link
+                            to="/commercial-plumbing-mesa-az"
+                            className="block rounded-lg px-4 py-2 text-sm font-semibold text-primary hover:bg-muted"
+                          >
+                            Commercial Plumbing
+                          </Link>
                         </div>
                       </div>
                     </div>
@@ -161,6 +167,13 @@ export function Navbar() {
                           {service.name}
                         </Link>
                       ))}
+                      <Link
+                        to="/commercial-plumbing-mesa-az"
+                        onClick={() => setOpen(false)}
+                        className="block border-b border-border py-3 text-sm font-semibold text-primary"
+                      >
+                        Commercial Plumbing
+                      </Link>
                     </div>
                   </div>
                 );

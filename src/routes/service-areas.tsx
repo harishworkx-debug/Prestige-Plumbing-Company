@@ -6,8 +6,8 @@ import { Reveal } from "@/components/Reveal";
 import { CTABand, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
-const title = `Plumbing Service Areas | ${business.name} Mesa & East Valley`;
-const description = `${business.name} serves Mesa, Gilbert, Chandler, Tempe, Scottsdale, Phoenix, Queen Creek & the East Valley with 24/7 licensed plumbing. Call ${business.phoneDisplay}.`;
+const title = `East Valley Plumbing Service Areas | Prestige Plumbing`;
+const description = `${business.name} serves Mesa, Gilbert, Chandler, Tempe, Scottsdale, Phoenix, Queen Creek & East Valley with 24/7 licensed plumbing. Call ${business.phoneDisplay}.`;
 
 export const Route = createFileRoute("/service-areas")({
   head: () => ({
@@ -35,9 +35,10 @@ function AreasIndex() {
       <section className="surface-panel py-16 lg:py-24">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <SectionHeading
+            as="h1"
             eyebrow="Service Coverage"
             center={false}
-            title={`Licensed Plumbers Serving Mesa & The Phoenix East Valley`}
+            title={`Plumbing Service Areas Across Mesa & the East Valley`}
             text={`Our central operations hub is located at 1120 E Jarvis Ave in Mesa, AZ. Our fully equipped mobile plumbing units provide direct residential and commercial service across the East Valley and metropolitan Phoenix.`}
           />
 
