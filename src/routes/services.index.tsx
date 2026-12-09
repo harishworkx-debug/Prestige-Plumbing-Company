@@ -11,7 +11,7 @@ export const Route = createFileRoute("/services/")({
   head: () => ({
     meta: meta(
       `Plumbing Services in Mesa, AZ | Prestige Plumbing`,
-      `Full-service plumbing in Mesa & East Valley: emergency repairs, water heaters, drain cleaning, hydro jetting, slab leaks, gas lines & repiping. Call ${business.phoneDisplay}.`,
+      `Full-service plumbing in Mesa & East Valley: emergency repairs, water heaters, drain cleaning, hydro jetting, slab leaks & repiping. Call (480) 885-4724.`,
       "/services",
     ),
     links: [{ rel: "canonical", href: abs("/services") }],

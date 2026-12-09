@@ -14,7 +14,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: meta(
       `Plumbing Company in Mesa, AZ | Prestige Plumbing`,
-      `Need a licensed plumber in Mesa, AZ? ${business.name} provides 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 885-4724.`,
+      `Licensed plumber in Mesa, AZ for 24/7 emergency repairs, water heaters, drain cleaning & slab leaks. Call (480) 885-4724.`,
       "/",
     ),
     links: [{ rel: "canonical", href: abs("/") }],

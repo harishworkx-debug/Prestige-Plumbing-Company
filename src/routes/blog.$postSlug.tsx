@@ -158,6 +158,37 @@ function BlogPost() {
         </section>
 
         <div className="mx-auto max-w-3xl px-4 py-12 lg:px-8">
+          {relatedService && (
+            <div className="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-primary/20 bg-primary/5 p-5">
+              <div>
+                <p className="text-xs font-bold tracking-wider text-primary uppercase">
+                  Need Same-Day Help in Mesa &amp; East Valley?
+                </p>
+                <p className="mt-1 text-sm font-medium text-foreground">
+                  Explore our{" "}
+                  <Link
+                    to="/$slug"
+                    params={{ slug: relatedService.slug }}
+                    className="font-bold text-primary underline underline-offset-4"
+                  >
+                    {relatedService.name}
+                  </Link>{" "}
+                  or call{" "}
+                  <a href={business.phoneHref} className="font-bold text-primary hover:underline">
+                    {business.phoneDisplay}
+                  </a>
+                  .
+                </p>
+              </div>
+              <Link
+                to="/$slug"
+                params={{ slug: relatedService.slug }}
+                className="inline-flex items-center gap-1.5 rounded-full gradient-brand px-4 py-2 text-xs font-bold text-primary-foreground shadow-card"
+              >
+                View Service <ArrowRight className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          )}
           <img
             src={images[post.image]}
             alt={post.title}

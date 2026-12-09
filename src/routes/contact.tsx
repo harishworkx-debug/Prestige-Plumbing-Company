@@ -3,6 +3,7 @@ import { Phone, Mail, MapPin, Clock, ShieldCheck } from "lucide-react";
 import { business, homeFaqs } from "@/data/site";
 import { Reveal } from "@/components/Reveal";
 import { CTAButtons, FAQList, MapEmbed, SectionHeading } from "@/components/ui-kit";
+import { CallbackForm } from "@/components/CallbackForm";
 import { meta, breadcrumbSchema, webPageSchema, faqSchema, abs } from "@/lib/seo";
 
 const title = `Contact Prestige Plumbing | 24/7 Mesa Plumber`;
@@ -87,25 +88,28 @@ function ContactPage() {
 
       <section className="py-16">
         <div className="mx-auto grid max-w-7xl gap-10 px-4 lg:grid-cols-2 lg:px-8">
-          <div className="grid gap-5 sm:grid-cols-2">
-            {details.map((d, i) => (
-              <Reveal key={d.label} delay={(i % 2) * 0.06}>
-                <div className="h-full rounded-2xl border border-border bg-card p-6 shadow-card">
-                  <d.icon className="h-5 w-5 text-primary" />
-                  <h2 className="mt-3 font-display text-lg font-bold">{d.label}</h2>
-                  {d.href ? (
-                    <a
-                      href={d.href}
-                      className="mt-1 block text-sm leading-relaxed text-muted-foreground hover:text-primary"
-                    >
-                      {d.value}
-                    </a>
-                  ) : (
-                    <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{d.value}</p>
-                  )}
-                </div>
-              </Reveal>
-            ))}
+          <div className="space-y-8">
+            <CallbackForm source="contact_page" />
+            <div className="grid gap-5 sm:grid-cols-2">
+              {details.map((d, i) => (
+                <Reveal key={d.label} delay={(i % 2) * 0.06}>
+                  <div className="h-full rounded-2xl border border-border bg-card p-6 shadow-card">
+                    <d.icon className="h-5 w-5 text-primary" />
+                    <h2 className="mt-3 font-display text-lg font-bold">{d.label}</h2>
+                    {d.href ? (
+                      <a
+                        href={d.href}
+                        className="mt-1 block text-sm leading-relaxed text-muted-foreground hover:text-primary"
+                      >
+                        {d.value}
+                      </a>
+                    ) : (
+                      <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{d.value}</p>
+                    )}
+                  </div>
+                </Reveal>
+              ))}
+            </div>
           </div>
           <Reveal delay={0.12}>
             <MapEmbed />

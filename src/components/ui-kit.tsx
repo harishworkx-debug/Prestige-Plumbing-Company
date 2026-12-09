@@ -1,11 +1,13 @@
 import { Phone } from "lucide-react";
 import { business } from "@/data/site";
+import { trackPhoneClick } from "@/lib/analytics";
 
 export function CTAButtons({ label = "Call Now", dark = false }: { label?: string; dark?: boolean }) {
   return (
     <div className="flex flex-wrap gap-3">
       <a
         href={business.phoneHref}
+        onClick={() => trackPhoneClick("cta_button")}
         className="inline-flex items-center gap-2 rounded-full gradient-brand px-7 py-4 text-sm font-bold text-primary-foreground shadow-float transition-transform hover:scale-105"
       >
         <Phone className="h-4 w-4" /> {label} · {business.phoneDisplay}

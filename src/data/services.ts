@@ -72,7 +72,7 @@ const coreServices: Service[] = [
     h1: "Emergency Plumber in Mesa, AZ",
     tagline: "24/7 emergency plumber for burst pipes, sewer backups, leaks and no-hot-water calls in Mesa and the East Valley",
     metaTitle: "Emergency Plumber Mesa AZ | 24/7 Same-Day Service",
-    metaDescription: "24/7 emergency plumber in Mesa, AZ for burst pipes, active leaks, overflowing toilets & sewer backups. Fast dispatch & upfront pricing. Call (480) 885-4724.",
+    metaDescription: "24/7 emergency plumber in Mesa, AZ for burst pipes, active leaks, overflowing toilets & sewer backups. Same-day dispatch. Call (480) 885-4724.",
     image: "emergencyPlumbing",
     intro: [
       "Unexpected plumbing problems can interrupt your day and put your Mesa home at risk of water damage. A burst pipe, overflowing toilet, leaking water heater or backed-up sewer drain may need prompt attention to prevent the problem from getting worse.",
@@ -829,7 +829,7 @@ const coreServices: Service[] = [
     h1: "Gas Line Repair & Installation in Mesa, AZ",
     tagline: "Licensed gas pipe repair, electronic leak detection, and appliance installation ",
     metaTitle: "Gas Line Repair & Installation Mesa AZ | Prestige",
-    metaDescription: "Licensed gas line repair & installation in Mesa, AZ. Leak detection, red-tag clearance, appliance hookups, fire pits & pool heaters. Call (480) 885-4724.",
+    metaDescription: "Licensed gas line repair & installation in Mesa, AZ. Leak detection, red-tag clearance, BBQ & pool heater lines. Call (480) 885-4724.",
     image: "gasLine",
     intro: [
       "Natural gas is an efficient, reliable energy source for heating, cooking, and outdoor living in Arizona. However, because natural gas is combustible and pressurized, working on gas piping requires rigorous adherence to Arizona Registrar of Contractors standards and municipal mechanical codes. Faulty pipe joints, undersized sizing, or improper materials pose severe safety hazards.",

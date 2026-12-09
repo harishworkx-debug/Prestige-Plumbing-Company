@@ -27,7 +27,7 @@ import { CTABand, CTAButtons, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
 const title = `About Prestige Plumbing Company | Mesa, AZ Plumbers`;
-const description = `${business.name} is a family-owned plumbing contractor in Mesa, AZ. Master plumbers, upfront flat-rate pricing, and 24/7 emergency service. Call ${business.phoneDisplay}.`;
+const description = `Family-owned plumbing contractor in Mesa, AZ. Master plumbers, upfront flat-rate pricing & 24/7 emergency service. Call (480) 885-4724.`;
 
 export const Route = createFileRoute("/about")({
   head: () => ({

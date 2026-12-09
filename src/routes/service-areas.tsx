@@ -7,7 +7,7 @@ import { CTABand, SectionHeading } from "@/components/ui-kit";
 import { meta, breadcrumbSchema, webPageSchema, abs } from "@/lib/seo";
 
 const title = `East Valley Plumbing Service Areas | Prestige Plumbing`;
-const description = `${business.name} serves Mesa, Gilbert, Chandler, Tempe, Scottsdale, Phoenix, Queen Creek & East Valley with 24/7 licensed plumbing. Call ${business.phoneDisplay}.`;
+const description = `Serving Mesa, Gilbert, Chandler, Tempe, Scottsdale, Phoenix, Queen Creek & East Valley with 24/7 licensed plumbing. Call (480) 885-4724.`;
 
 export const Route = createFileRoute("/service-areas")({
   head: () => ({

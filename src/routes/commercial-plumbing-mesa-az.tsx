@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Building2, CheckCircle2, ShieldCheck, Wrench } from "lucide-react";
 import { business } from "@/data/site";
 import { CTAButtons, CTABand, FAQList, SectionHeading } from "@/components/ui-kit";
+import { CallbackForm } from "@/components/CallbackForm";
 import { abs, breadcrumbSchema, faqSchema, meta, serviceSchema, webPageSchema } from "@/lib/seo";
 
 const path = "/commercial-plumbing-mesa-az";
@@ -275,6 +276,17 @@ function CommercialPlumbingPage() {
       </section>
 
       <section className="py-16">
+        <div className="mx-auto max-w-4xl px-4 lg:px-8">
+          <CallbackForm
+            source="commercial_page"
+            defaultService="Commercial / Industrial Plumbing"
+            heading="Request a Commercial Plumbing Estimate or Walkthrough"
+            subheading="Tell us about your Mesa or East Valley commercial property, facility issue, or maintenance schedule. For urgent commercial shutoffs or backups, call (480) 885-4724."
+          />
+        </div>
+      </section>
+
+      <section className="surface-panel py-16">
         <div className="mx-auto max-w-4xl px-4 lg:px-8">
           <SectionHeading
             eyebrow="Commercial Plumbing FAQ"

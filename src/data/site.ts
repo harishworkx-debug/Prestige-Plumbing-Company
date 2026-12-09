@@ -19,7 +19,7 @@ export const business = {
   hours: "Open 24 Hours — Emergency Service Available 24/7",
   lat: 33.4099434,
   lng: -111.8093683,
-  mapLink: "https://maps.app.goo.gl/z42AQS4zfJBk9zb86",
+  mapLink: "https://maps.app.goo.gl/xZwxaiqhPzZ85x5bA",
   mapEmbed:
     "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3330.50991853171!2d-111.80936828905934!3d33.40994785126149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x872ba70be73a5803%3A0x56e9aa95dc356cab!2sPrestige%20Plumbing%20Company!5e0!3m2!1sen!2sin!4v1796378880057!5m2!1sen!2sin",
 };
