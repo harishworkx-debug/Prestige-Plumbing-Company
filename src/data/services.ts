@@ -255,7 +255,7 @@ const coreServices: Service[] = [
     name: "Water Heater Services",
     h1: "Water Heater Repair & Replacement in Mesa, AZ",
     tagline: "Water heater repair, replacement and tankless installation for Mesa homes and businesses",
-    metaTitle: "Water Heater Repair & Install Mesa AZ | Prestige",
+    metaTitle: "Water Heater Repair Mesa AZ | Tank & Tankless Install",
     metaDescription: "Water heater repair & replacement in Mesa, AZ. Tank & tankless installation, hard water flush & upfront estimates. Call (480) 885-4724.",
     image: "waterHeaters",
     intro: [
@@ -573,7 +573,7 @@ const coreServices: Service[] = [
     name: "Leak Detection & Slab Leaks",
     h1: "Leak Detection & Slab Leak Repair in Mesa, AZ",
     tagline: "Non-invasive electronic acoustic detection and overhead PEX reroutes by licensed Mesa contractors",
-    metaTitle: "Slab Leak Detection & Repair Mesa AZ | Prestige",
+    metaTitle: "Leak Detection Mesa AZ | Slab Leak Repair & Reroute",
     metaDescription: "Leak detection & slab leak repair in Mesa, AZ. Non-invasive acoustic tracing, thermal imaging & PEX reroutes. Call (480) 885-4724 for an estimate.",
     image: "leakDetection",
     intro: [
@@ -710,7 +710,7 @@ const coreServices: Service[] = [
     name: "Repiping & Pipe Repair",
     h1: "Whole-Home Repipe & Pipe Replacement in Mesa, AZ",
     tagline: "Replace failing copper, polybutylene, and galvanized pipes with Uponor PEX-A by licensed master plumbers",
-    metaTitle: "Whole-Home Repipe Mesa AZ | PEX-A Repiping",
+    metaTitle: "Repiping Mesa AZ | Whole-Home PEX-A Pipe Repipe",
     metaDescription: "Whole-home repipe & repiping in Mesa, AZ. Replace aging copper & polybutylene pipes with Uponor PEX-A. 25-yr warranty. Call (480) 885-4724.",
     image: "repiping",
     intro: [
@@ -841,7 +841,7 @@ const coreServices: Service[] = [
     name: "Residential Gas Line Services",
     h1: "Gas Line Repair & Installation in Mesa, AZ",
     tagline: "Licensed gas pipe repair, electronic leak detection, and appliance installation ",
-    metaTitle: "Gas Line Repair & Installation Mesa AZ | Prestige",
+    metaTitle: "Gas Line Repair Mesa AZ | Installation & Leak Fix",
     metaDescription: "Licensed gas line repair & installation in Mesa, AZ. Leak detection, red-tag clearance, BBQ & pool heater lines. Call (480) 885-4724.",
     image: "gasLine",
     intro: [
@@ -1258,7 +1258,7 @@ const coreServices: Service[] = [
     name: "Residential Plumbing & Maintenance",
     h1: "Residential Plumbing and Maintenance in Mesa, AZ",
     tagline: "Comprehensive plumbing inspections, water pressure regulation, and water softener care in Mesa, AZ",
-    metaTitle: "Residential Plumber Mesa AZ | Inspections & PRV Repair",
+    metaTitle: "Residential Plumbing Mesa AZ | Inspections & PRV",
     metaDescription: "Residential plumbing in Mesa, AZ: home plumbing inspections, PRV high water pressure repair, leak checks & preventative care. Call (480) 885-4724.",
     image: "residentialPlumbing",
     intro: [
