@@ -178,13 +178,13 @@ export const areas: Area[] = [
     slug: "plumber-chandler-az",
     city: "Chandler",
     zips: "85224, 85225, 85226, 85248, 85249, 85286",
-    metaTitle: "Plumber in Chandler, AZ | Licensed 24/7 Service",
-    metaDescription: "Licensed plumber in Chandler, AZ for water heaters, polybutylene repiping, slab leaks & drain cleaning. Upfront estimates: (480) 885-4724.",
+    metaTitle: "Licensed Plumber in Chandler, AZ | 24/7 Service",
+    metaDescription: "Licensed plumber in Chandler, AZ for water heaters, polybutylene repiping, slab leaks & drain cleaning. Upfront flat-rate estimates: (480) 885-4724.",
     headline: "Licensed Plumber in Chandler, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Dispatched from our central Mesa shop (1120 E Jarvis Ave) via Loop 101 and Price Rd. Same-day service and 24/7 emergency dispatch across all Chandler communities (30–45 mins).",
     intro: [
       "Chandler transformed from an agricultural center into a high-tech manufacturing hub, and its residential plumbing infrastructure reflects that distinct history. The historic downtown core contains classic mid-century homes with aging cast-iron drains, while master-planned communities like Ocotillo, Fulton Ranch, and Sun Lakes feature 1980s and 1990s plumbing systems.",
-      "Prestige Plumbing Company provides full residential and commercial plumbing services across Chandler. Dispatched directly from our central Mesa shop via the Loop 101 corridor, our licensed licensed master plumbers handle everything from urgent water heater replacements to non-invasive slab leak pinpointing and whole-home repiping.",
+      "Prestige Plumbing Company provides full residential and commercial plumbing services across Chandler. Dispatched directly from our central Mesa shop via the Loop 101 corridor, our licensed master plumbers handle everything from urgent water heater replacements to non-invasive slab leak pinpointing and whole-home repiping.",
       "In south Chandler and Sun Lakes, many homes still contain defective polybutylene piping or aging copper lines entering the pinhole pitting failure window. We provide honest condition assessments, clear flat-rate pricing, and durable workmanship backed by our comprehensive warranty.",
     ],
     landmarks: [
@@ -468,13 +468,13 @@ export const areas: Area[] = [
     slug: "plumber-glendale-az",
     city: "Glendale",
     zips: "85301, 85302, 85303, 85304, 85305, 85306, 85307, 85308, 85310",
-    metaTitle: "Plumber in Glendale, AZ | Licensed 24/7 Service",
-    metaDescription: "Licensed plumber in Glendale, AZ for water heaters, drain cleaning, repiping & 24/7 emergency repairs. Upfront flat rates: (480) 885-4724.",
+    metaTitle: "Plumber in Glendale, AZ | Repiping, Water Heaters & 24/7",
+    metaDescription: "Licensed plumber in Glendale, AZ for water heater repair, galvanized repiping, drain cleaning & 24/7 emergencies. Upfront pricing: (480) 885-4724.",
     headline: "Licensed Plumber in Glendale, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Mobile service units dispatched across the Valley from our Mesa shop. Full scheduled repiping, water heater, and emergency service throughout Glendale.",
     intro: [
       "Glendale spans a diverse range of residential eras, from the historic bungalow neighborhoods near Catlin Court and downtown Glendale to the expansive 1970s, 1980s, and 1990s subdivisions surrounding Arrowhead Ranch and Thunderbird.",
-      "Prestige Plumbing Company provides full residential and commercial plumbing services across Glendale. Dispatched from our central Mesa headquarters, our licensed licensed master plumbers arrive fully equipped to resolve complex plumbing challenges, from emergency burst pipes to whole-home repiping projects.",
+      "Prestige Plumbing Company provides full residential and commercial plumbing services across Glendale. Dispatched from our central Mesa headquarters, our licensed master plumbers arrive fully equipped to resolve complex plumbing challenges, from emergency burst pipes to whole-home repiping projects.",
       "Older central Glendale homes frequently suffer from low water pressure caused by internal corrosion in original galvanized supply lines. Across Arrowhead Ranch, water heater failures and hard water mineral scaling are common. We provide transparent flat-rate pricing, clean worksites, and dependable warranty-backed repairs.",
     ],
     landmarks: [
@@ -683,14 +683,14 @@ export const areas: Area[] = [
     slug: "plumber-ahwatukee-az",
     city: "Ahwatukee",
     zips: "85044, 85045, 85048",
-    metaTitle: "Plumber in Ahwatukee, AZ | Water Heaters & Leaks",
-    metaDescription: "Licensed plumber in Ahwatukee, AZ for slab leak detection, water heater replacement, commercial plumbing & PEX reroutes. Call (480) 885-4724.",
+    metaTitle: "Plumber in Ahwatukee, AZ | Water Heaters, Leaks & 24/7",
+    metaDescription: "Licensed plumber in Ahwatukee, AZ for water heater replacement, slab leak repair, commercial plumbing & 24/7 emergencies. Call (480) 885-4724.",
     headline: "Licensed Plumber in Ahwatukee, AZ | Dispatched from Mesa Hub",
     dispatchNote: "Dispatched from our central Mesa shop via Loop 202 South Mountain Freeway. Rapid 35–50 minute response for Foothills and Mountain Park Ranch neighborhoods.",
     intro: [
       "Ahwatukee is a picturesque urban village tucked into the southern foothills of South Mountain Park. Its residential construction reflects a concentrated building period—largely spanning the 1980s through the late 1990s in master-planned communities like Mountain Park Ranch, Lakewood, and Club West.",
       "That concentrated construction era puts most Ahwatukee homes directly into the age window where original soft copper supply lines routed beneath concrete slabs begin to develop pinhole leaks. Prestige Plumbing Company provides expert non-invasive electronic acoustic leak detection and overhead PEX-A attic rerouting throughout Ahwatukee.",
-      "Dispatched from our central Mesa headquarters via the Loop 202 South Mountain Freeway corridor, our licensed licensed master plumbers arrive in fully equipped mobile workshops. We provide upfront flat-rate quotes, clean worksites, and permanent plumbing solutions that protect your foundation and flooring.",
+      "Dispatched from our central Mesa headquarters via the Loop 202 South Mountain Freeway corridor, our licensed master plumbers arrive in fully equipped mobile workshops. We provide upfront flat-rate quotes, clean worksites, and permanent plumbing solutions that protect your foundation and flooring.",
     ],
     landmarks: [
       "South Mountain Park and Preserve",
@@ -724,6 +724,10 @@ export const areas: Area[] = [
       {
         title: "Rocky Terrain Excavation Challenges",
         text: "Rocky soil along the foothills makes digging costly. Our non-invasive leak detection and overhead reroute solutions eliminate the need for expensive ground excavation.",
+      },
+      {
+        title: "Ahwatukee Commercial & Retail Plumbing Support",
+        text: "From Foothills Towne Center retail suites to medical offices and restaurants along Chandler Blvd, we provide commercial drain clearing, water heater replacement, and preventative maintenance.",
       },
     ],
     projectSpotlight: {

@@ -71,8 +71,8 @@ const coreServices: Service[] = [
     name: "Emergency Plumbing",
     h1: "Emergency Plumber in Mesa, AZ",
     tagline: "24/7 emergency plumber for burst pipes, sewer backups, leaks and no-hot-water calls in Mesa and the East Valley",
-    metaTitle: "Emergency Plumber Mesa AZ | 24/7 Same-Day Service",
-    metaDescription: "24/7 emergency plumber in Mesa, AZ for burst pipes, active leaks, overflowing toilets & sewer backups. Same-day dispatch. Call (480) 885-4724.",
+    metaTitle: "Emergency Plumber Mesa AZ | 24/7 Same-Day Dispatch",
+    metaDescription: "24/7 emergency plumber in Mesa, AZ for burst pipes, overflowing toilets, slab leaks & sewer backups. Upfront flat-rate pricing. Call (480) 885-4724 now.",
     image: "emergencyPlumbing",
     intro: [
       "Unexpected plumbing problems can interrupt your day and put your Mesa home at risk of water damage. A burst pipe, overflowing toilet, leaking water heater or backed-up sewer drain may need prompt attention to prevent the problem from getting worse.",
@@ -109,6 +109,13 @@ const coreServices: Service[] = [
         body: [
           "Some plumbing problems can wait for a scheduled appointment. Others need immediate attention, especially when water is actively escaping, wastewater is entering the home or a plumbing failure is affecting essential fixtures.",
           "Our licensed plumbers arrive prepared to locate the source of active flooding, isolate the damaged pipe branch or fixture, and perform code-compliant repairs that protect your home from long-term structural moisture damage.",
+        ],
+      },
+      {
+        heading: "First 60 Seconds: Emergency Shutoff & Pricing Transparency",
+        body: [
+          "Before our truck arrives, turn off your main water shutoff valve (typically located near the front hose bibb or garage wall) or the local angle stop under the leaking fixture. If your water heater is leaking, shut off its cold-water supply valve and switch the unit to pilot/off.",
+          "Emergency service pricing depends on whether the issue is a localized fixture/valve repair, an active main-line shutoff, or a sewer backup requiring camera diagnostics. You receive an upfront flat-rate quote in writing before approved repair work begins.",
         ],
       },
       {
@@ -420,8 +427,8 @@ const coreServices: Service[] = [
     name: "Drain & Sewer Services",
     h1: "Drain Cleaning & Sewer Repair in Mesa, AZ",
     tagline: "Motorized cabling, high-pressure hydro jetting, and HD sewer camera inspections in Mesa, AZ",
-    metaTitle: "Drain Cleaning & Sewer Repair Mesa AZ | Prestige",
-    metaDescription: "Drain cleaning & sewer line repair in Mesa, AZ. Clogged drains, 4,000 PSI hydro jetting & HD camera inspections. Upfront pricing: (480) 885-4724.",
+    metaTitle: "Drain Cleaning Mesa AZ | Hydro Jetting & Sewer Repair",
+    metaDescription: "Need drain cleaning in Mesa, AZ? Same-day drain clearing, 4,000 PSI hydro jetting & HD sewer camera inspections. Upfront flat-rate pricing: (480) 885-4724.",
     image: "drainAndSewer",
     intro: [
       "Slow drains, recurring clogs and sewer backups can interfere with daily life and may indicate a problem deeper in the drainage system. Identifying the location and cause of a blockage helps determine the most appropriate way to restore drainage.",
@@ -457,9 +464,15 @@ const coreServices: Service[] = [
           "The right service depends on the obstruction, pipe material, access and condition of the drainage system.",
           "Drain clearing: Used to address an obstruction in an individual fixture line or an accessible branch drain.",
           "Drain camera inspection: A suitable camera inspection can help identify blockages, root intrusion, pipe damage or other visible conditions inside an accessible sewer line.",
-          "Hydro jetting: High-pressure water cleaning may be appropriate for certain lines and types of buildup. Pipe condition and the nature of the blockage should be assessed before this method is selected.",
+          "Hydro jetting: High-pressure 4,000 PSI water jetting scours grease, hard-water scale, and tree roots from pipe walls rather than punching a temporary hole.",
           "Sewer line repair: If the pipe is cracked, displaced, damaged or otherwise structurally compromised, clearing the blockage alone may not resolve the underlying issue.",
-          "Repair methods and available equipment should be confirmed for the specific job.",
+        ],
+      },
+      {
+        heading: "Motorized Cabling vs. Hydro Jetting & Pricing Factors",
+        body: [
+          "Standard motorized cabling is ideal for localized hair or paper clogs in a single sink, tub, or toilet branch. For recurring main-line backups, heavy kitchen grease, or invasive tree roots, 4,000 PSI hydro jetting provides a full-diameter clean.",
+          "Final drain cleaning cost depends on cleanout accessibility, whether it is a fixture branch or main sewer lateral, and whether a camera inspection or hydro jetting is needed. We provide upfront written pricing on-site before work begins.",
         ],
       },
     ],
@@ -1245,8 +1258,8 @@ const coreServices: Service[] = [
     name: "Residential Plumbing & Maintenance",
     h1: "Residential Plumbing and Maintenance in Mesa, AZ",
     tagline: "Comprehensive plumbing inspections, water pressure regulation, and water softener care in Mesa, AZ",
-    metaTitle: "Residential Plumbing & Maintenance Mesa AZ | Prestige",
-    metaDescription: "Residential plumber in Mesa, AZ for home plumbing inspections, PRV high water pressure repair, pipe leaks & preventive maintenance. Call (480) 885-4724.",
+    metaTitle: "Residential Plumber Mesa AZ | Inspections & PRV Repair",
+    metaDescription: "Residential plumbing in Mesa, AZ: home plumbing inspections, PRV high water pressure repair, leak checks & preventative care. Call (480) 885-4724.",
     image: "residentialPlumbing",
     intro: [
       "A home's plumbing system includes water supply pipes, drains, fixtures, shut-off valves and equipment such as water heaters. A small problem in one component can sometimes indicate a wider issue, which is why understanding the cause matters as much as completing the repair.",
@@ -1290,6 +1303,13 @@ const coreServices: Service[] = [
         body: [
           "The City of Mesa notes that local water hardness varies by source, with reported values of approximately 12–22 grains per gallon.",
           "Homeowners considering water filtration or softening equipment can consult the City of Mesa's water-quality guidance to review hardness and mineral reports for their area.",
+        ],
+      },
+      {
+        heading: "High Water Pressure, PRV Replacement & Pricing Factors",
+        body: [
+          "Municipal supply pressure in parts of Mesa often exceeds 80 PSI, which strains appliance hoses, water heater relief valves, and under-slab copper lines. Installing a properly calibrated Pressure Reducing Valve (PRV) and thermal expansion tank protects your entire home.",
+          "Residential service pricing depends on valve accessibility, pipe diameter, and whether an expansion tank or shutoff upgrade is needed—all quoted upfront in writing before work starts.",
         ],
       },
     ],

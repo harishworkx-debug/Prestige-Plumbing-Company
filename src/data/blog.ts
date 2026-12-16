@@ -29,8 +29,8 @@ export const posts: Post[] = [
   {
     slug: "signs-you-need-drain-cleaning",
     title: "7 Signs You Need Professional Drain Cleaning in Mesa, AZ",
-    metaTitle: "7 Signs You Need Drain Cleaning Mesa AZ | Prestige",
-    metaDescription: "Slow drains, gurgling toilets, foul odors & recurring clogs are key signs you need your drains cleaned. Spot sewer warning signs early in Mesa, AZ.",
+    metaTitle: "7 Signs You Need Drain Cleaning (And Sewer Warning Signs)",
+    metaDescription: "Slow drains, gurgling toilets, drain flies & foul odors are signs you need your drains or sewer cleaned. Learn when to call a Mesa plumber.",
     excerpt: "Slow drains, gurgling toilets, and foul odors are early signs you need your drains or sewer cleaned. Learn the 7 warning signs Mesa homeowners should never ignore.",
     author: "Jesse Leyva (Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
@@ -87,6 +87,12 @@ export const posts: Post[] = [
         body: [
           "If running your kitchen sink causes water to back up into your laundry standpipe, or running the washing machine floods the master shower, your main drainage path is compromised. Treat this as an immediate plumbing emergency.",
           "Shut off all water-consuming appliances immediately. Adding more water volume to a blocked system will inevitably force sewage onto your flooring.",
+        ],
+      },
+      {
+        heading: "When to Snake vs. Hydro-Jet Your Drain Line",
+        body: [
+          "If you only have one slow sink or shower, a standard motorized drain snake (auger) can often clear hair or soap buildup quickly. However, if you notice multiple signs you need a sewer cleaning—such as gurgling toilets, recurring clogs, or sewage odors—a camera inspection and 4,000 PSI hydro jetting are recommended to clear grease and tree roots completely.",
         ],
       },
     ],
