@@ -136,6 +136,7 @@ function ServicePage({ s }: { s: Service }) {
           alt={`${s.name} services by ${business.name} in Mesa, Arizona`}
           width={1920}
           height={1280}
+          fetchPriority="high"
           className="absolute inset-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 gradient-hero-overlay" />
@@ -508,6 +509,14 @@ function ServicePage({ s }: { s: Service }) {
                     </Link>
                   </li>
                 ))}
+                <li>
+                  <Link
+                    to="/commercial-plumbing-mesa-az"
+                    className="font-semibold text-primary hover:underline"
+                  >
+                    Commercial Plumbing
+                  </Link>
+                </li>
               </ul>
             </div>
           </aside>

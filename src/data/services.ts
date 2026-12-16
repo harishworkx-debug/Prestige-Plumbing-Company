@@ -425,15 +425,15 @@ const coreServices: Service[] = [
   {
     slug: "drain-and-sewer-mesa-az",
     name: "Drain & Sewer Services",
-    h1: "Drain Cleaning & Sewer Repair in Mesa, AZ",
-    tagline: "Motorized cabling, high-pressure hydro jetting, and HD sewer camera inspections in Mesa, AZ",
-    metaTitle: "Drain Cleaning Mesa AZ | Hydro Jetting & Sewer Repair",
-    metaDescription: "Need drain cleaning in Mesa, AZ? Same-day drain clearing, 4,000 PSI hydro jetting & HD sewer camera inspections. Upfront flat-rate pricing: (480) 885-4724.",
+    h1: "Professional Drain Cleaning & Sewer Repair in Mesa, AZ",
+    tagline: "Motorized drain clearing, 4,000 PSI hydro jetting, and HD sewer camera inspections in Mesa, AZ",
+    metaTitle: "Drain Cleaning Mesa AZ | Sewer Repair & Hydro Jetting",
+    metaDescription: "Need drain cleaning in Mesa, AZ? Contact Prestige Plumbing for clogged drains, sewer inspections, hydro jetting and drain repair. Call for service.",
     image: "drainAndSewer",
     intro: [
-      "Slow drains, recurring clogs and sewer backups can interfere with daily life and may indicate a problem deeper in the drainage system. Identifying the location and cause of a blockage helps determine the most appropriate way to restore drainage.",
-      "When you need fast, reliable drain cleaning near you in Mesa, AZ, Prestige Plumbing Company clears clogged sinks, shower drains, toilet lines, and main sewer backups with upfront flat-rate pricing. Some blockages are limited to one fixture, while others affect multiple drains and require a more detailed investigation.",
-      "Instead of treating every clog the same way, the objective should be to identify the cause and select a solution suited to the condition of the pipe.",
+      "Slow drains, recurring clogs and sewer backups can quickly disrupt your home or business. When you need dependable drain cleaning services in Mesa, AZ, identifying the exact location and cause of the blockage is the fastest way to restore full flow.",
+      "Prestige Plumbing Company provides same-day drain clearing in Mesa, AZ for clogged sinks, shower drains, toilet backups, and main sewer line repair in Mesa, AZ. Whether you are dealing with localized clogged drains in Mesa, AZ or a whole-house backup, our trucks arrive with HD cameras and 4,000 PSI hydro jetting equipment.",
+      "Instead of guessing or using harsh chemicals that damage pipes, we inspect the line, explain your options clearly, and complete lasting sewer cleaning in Mesa, AZ with upfront flat-rate pricing.",
     ],
     benefits: [
       "High-definition video sewer camera inspection with depth and location locating",
@@ -469,10 +469,10 @@ const coreServices: Service[] = [
         ],
       },
       {
-        heading: "Motorized Cabling vs. Hydro Jetting & Pricing Factors",
+        heading: "Motorized Cabling vs. Hydro Jet Drain Cleaning in Mesa",
         body: [
-          "Standard motorized cabling is ideal for localized hair or paper clogs in a single sink, tub, or toilet branch. For recurring main-line backups, heavy kitchen grease, or invasive tree roots, 4,000 PSI hydro jetting provides a full-diameter clean.",
-          "Final drain cleaning cost depends on cleanout accessibility, whether it is a fixture branch or main sewer lateral, and whether a camera inspection or hydro jetting is needed. We provide upfront written pricing on-site before work begins.",
+          "Standard motorized cabling is ideal for localized hair or paper clogs in a single sink, tub, or toilet branch. For recurring main-line backups, heavy kitchen grease, or invasive tree roots, 4,000 PSI hydro jet drain cleaning in Mesa scours the full pipe diameter clean.",
+          "When camera diagnostics reveal a cracked or offset pipe rather than a simple clog, we provide targeted main drain line repair in Mesa, AZ and sewer line repair options—always quoted upfront in writing before work begins.",
         ],
       },
     ],

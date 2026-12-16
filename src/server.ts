@@ -44,9 +44,33 @@ function isH3SwallowedErrorBody(body: string): boolean {
   }
 }
 
+function getCanonicalRedirectUrl(request: Request): string | null {
+  const url = new URL(request.url);
+  const host = url.hostname.toLowerCase();
+  if (host !== "prestigeplumbingcompany.com" && host !== "www.prestigeplumbingcompany.com") {
+    return null;
+  }
+
+  const forwardedProto = request.headers.get("x-forwarded-proto")?.toLowerCase();
+  const isHttp = url.protocol === "http:" || forwardedProto === "http";
+  const isNonWww = host === "prestigeplumbingcompany.com";
+  const hasTrailingSlash = url.pathname.length > 1 && url.pathname.endsWith("/");
+
+  if (!isHttp && !isNonWww && !hasTrailingSlash) {
+    return null;
+  }
+
+  const cleanPath = hasTrailingSlash ? url.pathname.replace(/\/+$/, "") || "/" : url.pathname;
+  return `https://www.prestigeplumbingcompany.com${cleanPath}${url.search}`;
+}
+
 export default {
   async fetch(request: Request, env: unknown, ctx: unknown) {
     try {
+      const redirectUrl = getCanonicalRedirectUrl(request);
+      if (redirectUrl) {
+        return Response.redirect(redirectUrl, 301);
+      }
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);
