@@ -76,7 +76,7 @@ const coreServices: Service[] = [
     image: "emergencyPlumbing",
     intro: [
       "Unexpected plumbing problems can interrupt your day and put your Mesa home at risk of water damage. A burst pipe, overflowing toilet, leaking water heater or backed-up sewer drain may need prompt attention to prevent the problem from getting worse.",
-      "Prestige Plumbing Company helps Mesa homeowners explore plumbing assistance for urgent leaks, drainage problems and other plumbing failures. The right response depends on where the problem starts, how severe it is and whether water or wastewater is actively affecting your home.",
+      "Prestige Plumbing Company helps Mesa homeowners get a same-day plumber in Mesa, AZ for urgent leaks, drainage backups, and sudden fixture failures. The right response depends on where the problem starts, how severe it is, and whether water or wastewater is actively affecting your home.",
       "Whether you have discovered water under a sink or several drains have stopped working, identifying the source of the problem is the first step toward choosing an appropriate repair.",
     ],
     benefits: [
@@ -432,7 +432,7 @@ const coreServices: Service[] = [
     image: "drainAndSewer",
     intro: [
       "Slow drains, recurring clogs and sewer backups can interfere with daily life and may indicate a problem deeper in the drainage system. Identifying the location and cause of a blockage helps determine the most appropriate way to restore drainage.",
-      "Prestige Plumbing Company helps Mesa homeowners explore plumbing service options for clogged sinks, shower drains, toilet drainage problems and sewer line concerns. Some blockages are limited to one fixture, while others affect multiple drains and require a more detailed investigation.",
+      "When you need fast, reliable drain cleaning near you in Mesa, AZ, Prestige Plumbing Company clears clogged sinks, shower drains, toilet lines, and main sewer backups with upfront flat-rate pricing. Some blockages are limited to one fixture, while others affect multiple drains and require a more detailed investigation.",
       "Instead of treating every clog the same way, the objective should be to identify the cause and select a solution suited to the condition of the pipe.",
     ],
     benefits: [
@@ -708,15 +708,15 @@ const coreServices: Service[] = [
   {
     slug: "repiping-mesa-az",
     name: "Repiping & Pipe Repair",
-    h1: "Whole-Home Repiping & Pipe Repair in Mesa, AZ",
+    h1: "Whole-Home Repipe & Pipe Replacement in Mesa, AZ",
     tagline: "Replace failing copper, polybutylene, and galvanized pipes with Uponor PEX-A by licensed master plumbers",
-    metaTitle: "Whole-Home Repiping Mesa AZ | PEX-A Pipe Replace",
+    metaTitle: "Whole-Home Repipe Mesa AZ | PEX-A Repiping",
     metaDescription: "Whole-home repipe & repiping in Mesa, AZ. Replace aging copper & polybutylene pipes with Uponor PEX-A. 25-yr warranty. Call (480) 885-4724.",
     image: "repiping",
     intro: [
       "Plumbing supply systems have finite lifespans. In the East Valley, homes built prior to 1970 often have galvanized steel pipes that are severely choked with internal rust and mineral scale. Homes constructed from the late 1970s through 1990s frequently contain defective polybutylene (Quest) piping or soft copper lines that suffer from recurring pinhole leaks due to Arizona's aggressive water chemistry.",
       "When spot repairs become an annual headache, a whole-home repipe is the smartest long-term investment you can make in your property. Prestige Plumbing Company specializes in whole-home repiping using industry-leading Uponor PEX-A expansion piping.",
-      "Our licensed and bonded licensed master plumbers execute repiping projects with surgical precision, keeping wall openings minimal and ensuring your household has running water at the end of every work day.",
+      "Our licensed and bonded master plumbers execute repipe projects with surgical precision, keeping wall openings minimal and ensuring your household has running water at the end of every work day.",
     ],
     benefits: [
       "Restores full, balanced water pressure across all household fixtures simultaneously",

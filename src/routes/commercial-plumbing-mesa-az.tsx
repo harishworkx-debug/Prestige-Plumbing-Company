@@ -100,8 +100,9 @@ function CommercialPlumbingPage() {
               Commercial Plumbing Contractor in Mesa, AZ
             </h1>
             <p className="mt-5 max-w-2xl text-lg leading-relaxed text-secondary-foreground/80">
-              Keep your business open with dependable commercial plumbing repairs, drain cleaning,
-              water heaters, gas lines and maintenance from a local Mesa contractor.
+              Keep your business open with a licensed commercial plumber in Mesa, AZ. As a local
+              Mesa commercial plumbing contractor, we handle commercial repairs, drain cleaning,
+              water heaters, gas lines, and preventative maintenance.
             </p>
             <div className="mt-8">
               <CTAButtons dark label="Call Commercial Plumbing" />
