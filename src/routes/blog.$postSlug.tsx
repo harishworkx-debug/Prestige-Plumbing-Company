@@ -4,8 +4,8 @@ import { images } from "@/data/images";
 import { posts, postBySlug, type Post } from "@/data/blog";
 import { business } from "@/data/site";
 import { Reveal } from "@/components/Reveal";
-import { CTABand, SectionHeading } from "@/components/ui-kit";
-import { meta, breadcrumbSchema, articleSchema, abs } from "@/lib/seo";
+import { CTABand, FAQList, SectionHeading } from "@/components/ui-kit";
+import { meta, breadcrumbSchema, articleSchema, faqSchema, abs } from "@/lib/seo";
 
 const postServiceMap: Record<string, { name: string; slug: string; text: string }> = {
   "signs-you-need-drain-cleaning": {
@@ -73,6 +73,31 @@ const postServiceMap: Record<string, { name: string; slug: string; text: string 
     slug: "residential-plumbing-mesa-az",
     text: "Experiencing high water pressure or banging pipes? Learn how our licensed Mesa plumbers test static pressure and replace failing PRV valves.",
   },
+  "drain-cleaning-cost-mesa-az": {
+    name: "Drain & Sewer Cleaning in Mesa, AZ",
+    slug: "drain-and-sewer-mesa-az",
+    text: "Want an upfront flat-rate quote for drain clearing, camera inspection, or 4,000 PSI hydro jetting in Mesa? View our drain and sewer services.",
+  },
+  "signs-of-main-sewer-line-clog-mesa": {
+    name: "Main Sewer Line Clearing & Repair",
+    slug: "drain-and-sewer-mesa-az",
+    text: "Multiple slow drains or gurgling toilets point to a main sewer restriction. Learn how we inspect and clear Mesa sewer lines.",
+  },
+  "emergency-plumbing-problems-mesa-az": {
+    name: "24/7 Emergency Plumbing Dispatch",
+    slug: "emergency-plumbing-mesa-az",
+    text: "Dealing with a burst pipe, active leak, or sewage backup right now? Our licensed Mesa emergency plumbers dispatch 24/7.",
+  },
+  "signs-your-mesa-home-needs-repiping": {
+    name: "Whole-Home PEX-A Repiping",
+    slug: "repiping-mesa-az",
+    text: "Experiencing recurring pinhole leaks, low water pressure, or aging polybutylene pipes? Explore our Uponor PEX-A repiping service.",
+  },
+  "when-to-replace-sewer-line-mesa-az": {
+    name: "Sewer Line Inspection & Replacement",
+    slug: "drain-and-sewer-mesa-az",
+    text: "Suspect a cracked, collapsed, or root-damaged sewer lateral? Schedule an HD sewer camera inspection in Mesa.",
+  },
 };
 
 export const Route = createFileRoute("/blog/$postSlug")({
@@ -105,6 +130,9 @@ export const Route = createFileRoute("/blog/$postSlug")({
             ]),
           ),
         },
+        ...(p.faqs && p.faqs.length > 0
+          ? [{ type: "application/ld+json", children: JSON.stringify(faqSchema(p.faqs)) }]
+          : []),
       ],
     };
   },
@@ -196,6 +224,14 @@ function BlogPost() {
             height={853}
             className="rounded-2xl shadow-card"
           />
+          {post.quickAnswer && (
+            <div className="mt-8 rounded-2xl border border-primary/25 bg-primary/5 p-6">
+              <p className="text-xs font-bold tracking-widest text-primary uppercase">
+                Quick Answer
+              </p>
+              <p className="mt-2 text-sm leading-relaxed text-foreground">{post.quickAnswer}</p>
+            </div>
+          )}
           <div className="mt-10 space-y-10">
             {post.sections.map((sec) => (
               <section key={sec.heading}>
@@ -218,6 +254,15 @@ function BlogPost() {
               </section>
             ))}
           </div>
+
+          {post.faqs && post.faqs.length > 0 && (
+            <section className="mt-12">
+              <h2 className="font-display text-2xl font-bold">Frequently Asked Questions</h2>
+              <div className="mt-5">
+                <FAQList faqs={post.faqs} />
+              </div>
+            </section>
+          )}
 
           {/* DOCUMENTED FIELD CASE STUDY / DIAGNOSTIC NOTE */}
           {post.documentedExample && (

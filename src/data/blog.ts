@@ -20,7 +20,9 @@ export interface Post {
   readTime: string;
   category: string;
   image: ImageKey;
+  quickAnswer?: string;
   sections: { heading: string; body: string[]; list?: string[] }[];
+  faqs?: { q: string; a: string }[];
   documentedExample: PostDocumentedExample;
   takeaway: string;
 }
@@ -28,17 +30,19 @@ export interface Post {
 export const posts: Post[] = [
   {
     slug: "signs-you-need-drain-cleaning",
-    title: "7 Signs You Need Professional Drain Cleaning in Mesa, AZ",
-    metaTitle: "7 Signs You Need Drain Cleaning (And Sewer Warning Signs)",
-    metaDescription: "Slow drains, gurgling toilets, drain flies & foul odors are signs you need your drains or sewer cleaned. Learn when to call a Mesa plumber.",
-    excerpt: "Slow drains, gurgling toilets, and foul odors are early signs you need your drains or sewer cleaned. Learn the 7 warning signs Mesa homeowners should never ignore.",
+    title: "Signs You Need Drain Cleaning: 7 Warning Signs in Mesa, AZ",
+    metaTitle: "Signs You Need Drain Cleaning Mesa AZ | 7 Warnings",
+    metaDescription: "Slow drains, gurgling toilets, drain flies & foul odors are signs you need your drains cleaned. Learn causes, DIY limits & when to call a Mesa plumber.",
+    excerpt: "Slow drains, gurgling toilets, and foul odors are early signs you need your drains or sewer cleaned. Learn the causes, DIY limits, and when to call a Mesa plumber.",
     author: "Jesse Leyva (Master Plumber)",
     technicalReviewer: "Jesse Leyva, Master Plumber",
     date: "2026-05-12",
-    updatedDate: "2026-10-18",
+    updatedDate: "2026-12-16",
     readTime: "7 min read",
     category: "Drains",
     image: "blogDrain",
+    quickAnswer:
+      "You likely need professional drain cleaning if water pools in your shower, toilets gurgle when other fixtures run, drains emit persistent sewer odors, or multiple fixtures slow down at once. While a single slow sink can sometimes be cleared with a hand plunger or trap cleanout, recurring clogs, gurgling, and multi-fixture backups require motorized cabling, an HD sewer camera, or 4,000 PSI hydro jetting.",
     sections: [
       {
         heading: "1. Water Pools Around Your Feet in the Shower",
@@ -94,6 +98,27 @@ export const posts: Post[] = [
         body: [
           "If you only have one slow sink or shower, a standard motorized drain snake (auger) can often clear hair or soap buildup quickly. However, if you notice multiple signs you need a sewer cleaning—such as gurgling toilets, recurring clogs, or sewage odors—a camera inspection and 4,000 PSI hydro jetting are recommended to clear grease and tree roots completely.",
         ],
+      },
+      {
+        heading: "DIY Drain Cleaning Limits & When to Call a Mesa Plumber",
+        body: [
+          "Safe DIY steps are limited to clearing hair from a tub stopper, using a cup plunger on a single sink, or removing and rinsing a sink P-trap. Avoid caustic chemical drain openers—they generate heat that warps PVC joints, corrodes older cast-iron or galvanized pipes, and rarely dissolves grease or tree roots.",
+          "Call a licensed Mesa plumber immediately if more than one fixture backs up, toilets gurgle when the washer drains, or plunging fails twice in the same month. Our Drain & Sewer Mesa team uses HD sewer cameras and 4,000 PSI hydro jetting to clear the root cause safely.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Are chemical drain cleaners safe for Mesa home pipes?",
+        a: "No. Liquid chemical drain openers can corrode metal pipes, soften PVC glue joints, and sit trapped in standing water if the clog doesn't clear—creating a hazard for the plumber servicing your line.",
+      },
+      {
+        q: "Why does my toilet gurgle when my washing machine or shower drains?",
+        a: "Gurgling happens when a partial blockage in the main sewer line restricts airflow, pulling air through the nearest toilet water trap. It is a strong sign you need main-line drain or sewer cleaning.",
+      },
+      {
+        q: "How often should Mesa homeowners schedule drain cleaning?",
+        a: "Homes with mature trees near sewer lines or heavy kitchen grease use benefit from an annual camera check or preventative hydro jetting before a complete backup occurs.",
       },
     ],
     documentedExample: {
@@ -728,6 +753,236 @@ export const posts: Post[] = [
       technicalTakeaway: "Maintaining regulated water pressure protects water heaters, supply lines, and under-slab copper piping.",
     },
     takeaway: "Notice high water pressure or banging pipes in Mesa, Gilbert, or Chandler? Call Prestige Plumbing Company at (480) 885-4724 for an accurate static pressure test and PRV replacement.",
+  },
+  {
+    slug: "drain-cleaning-cost-mesa-az",
+    title: "How Much Does Drain Cleaning Cost in Mesa, AZ? Key Pricing Factors",
+    metaTitle: "Drain Cleaning Cost in Mesa, AZ | Pricing Factors",
+    metaDescription: "Wondering what affects drain cleaning cost in Mesa, AZ? Learn how clog location, cleanout access, camera inspections & hydro jetting impact pricing.",
+    excerpt: "Drain cleaning pricing in Mesa depends on whether the clog is in a single fixture branch or the main sewer line, cleanout accessibility, and whether hydro jetting is required.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: "5 min read",
+    category: "Drains",
+    image: "drainAndSewer",
+    quickAnswer:
+      "Drain cleaning cost in Mesa depends on three main factors: (1) whether the blockage is a single fixture drain or the main sewer lateral, (2) whether an accessible ground cleanout exists, and (3) whether motorized cabling or 4,000 PSI hydro jetting with a sewer camera inspection is needed. Prestige Plumbing Company provides upfront flat-rate pricing in writing before work begins.",
+    sections: [
+      {
+        heading: "1. Single Fixture Branch vs. Main Sewer Line Clearing",
+        body: [
+          "Clearing a localized hair or soap clog in a bathroom sink or shower branch takes less time and equipment than clearing a 60-foot main sewer line affected by grease or tree roots.",
+        ],
+      },
+      {
+        heading: "2. Cleanout Access & Roof Vent Entry",
+        body: [
+          "Homes with an accessible exterior two-way sewer cleanout allow faster, safer equipment entry than properties where technicians must pull a toilet or access a roof vent.",
+        ],
+      },
+      {
+        heading: "3. Motorized Cabling vs. Hydro Jetting & Camera Inspection",
+        body: [
+          "Standard cabling punches through soft obstructions, while 4,000 PSI hydro jetting scours heavy grease, hard-water scale, and root intrusion. An inline HD camera inspection verifies pipe condition so you don't pay for repeat snaking on a damaged pipe.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Do you provide upfront pricing before clearing a drain in Mesa?",
+        a: "Yes. Our licensed technicians inspect the access point and symptoms first and present a flat-rate written quote before starting any drain clearing.",
+      },
+      {
+        q: "When is a sewer camera inspection worth adding?",
+        a: "Whenever a drain backs up repeatedly, multiple fixtures are slow, or you are buying an older Mesa home with cast-iron or clay sewer piping.",
+      },
+    ],
+    documentedExample: {
+      title: "Upfront Assessment: Main Cleanout vs. Fixture Snaking in Mesa",
+      scenario: "A Mesa homeowner experienced recurring kitchen sink backups after two prior basic snake attempts elsewhere.",
+      resolution: "Accessing the exterior cleanout with a sewer camera revealed hardened cooking grease 25 feet down the lateral. Upfront flat-rate hydro jetting cleared the buildup permanently.",
+      technicalTakeaway: "Matching the right equipment to the actual obstruction prevents paying twice for temporary snaking.",
+    },
+    takeaway: "Need an honest, upfront quote for drain cleaning in Mesa, AZ? Call Prestige Plumbing Company at (480) 885-4724.",
+  },
+  {
+    slug: "signs-of-main-sewer-line-clog-mesa",
+    title: "Signs of a Main Sewer Line Clog in Mesa Homes (And What to Do)",
+    metaTitle: "Signs of a Main Sewer Line Clog in Mesa Homes",
+    metaDescription: "Multiple slow drains, sewage in your shower & gurgling toilets are signs of a main sewer line clog in Mesa. Learn what causes them and how to act fast.",
+    excerpt: "When more than one drain slows down or backs up simultaneously, the problem is usually in your main sewer line—not a single sink trap.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: "5 min read",
+    category: "Drains",
+    image: "drainOld",
+    quickAnswer:
+      "The clearest signs of a main sewer line clog in Mesa are multiple drains backing up at once, water rising in a ground-floor tub or shower when a toilet flushes, and gurgling fixtures. Stop running water immediately and call a licensed Mesa plumber for main-line clearing and camera inspection.",
+    sections: [
+      {
+        heading: "1. Lowest-Point Backups in Showers and Tubs",
+        body: [
+          "Because wastewater seeks the lowest open drain, a blocked main sewer lateral forces sewage up through ground-floor shower drains and bathtubs first.",
+        ],
+      },
+      {
+        heading: "2. Common Mesa Causes: Ficus Roots, Clay Joints & Scale",
+        body: [
+          "Older Mesa neighborhoods often have clay or cast-iron laterals where desert tree roots (especially ficus and mesquite) infiltrate tiny joint gaps in search of moisture.",
+        ],
+      },
+      {
+        heading: "3. Immediate Steps to Prevent Interior Flooding",
+        body: [
+          "Stop running dishwashers, washing machines, and showers right away. If you have an exterior sewer cleanout cap, loosening it carefully outside can relieve pressure until our truck arrives.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "Emergency Main Line Clearing in Central Mesa",
+      scenario: "Homeowner noticed toilet flushing caused water to back up into the hall bathtub.",
+      resolution: "Camera inspection located dense tree root intrusion 40 feet from the house. Our team cleared the roots and restored full flow the same day.",
+      technicalTakeaway: "Multi-fixture symptoms always point downstream to the main sewer lateral.",
+    },
+    takeaway: "Suspect a main sewer line clog in Mesa or the East Valley? Call Prestige Plumbing Company 24/7 at (480) 885-4724.",
+  },
+  {
+    slug: "emergency-plumbing-problems-mesa-az",
+    title: "Emergency Plumbing Problems That Need Immediate Attention in Mesa, AZ",
+    metaTitle: "Emergency Plumbing Problems in Mesa, AZ | 24/7 Guide",
+    metaDescription: "Burst pipes, sewage backups, leaking water heaters & gas odors require immediate help. Learn what counts as a plumbing emergency in Mesa, AZ.",
+    excerpt: "Knowing which plumbing failures require immediate 24/7 shutoff and dispatch—versus a next-day appointment—can save thousands in Arizona water damage.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: "5 min read",
+    category: "Emergency Plumbing",
+    image: "emergencyPlumbing",
+    quickAnswer:
+      "Call a 24/7 emergency plumber immediately for burst supply pipes, active ceiling or wall leaks, whole-house sewage backups, overflowing toilets that won't shut off, or leaking water heater tanks. If you smell natural gas, evacuate first and call 911 and Southwest Gas.",
+    sections: [
+      {
+        heading: "1. Active Pressurized Water Leaks & Burst Pipes",
+        body: [
+          "A ruptured supply line or failed plastic angle stop can release gallons per minute into drywall and flooring. Shut off your main house valve immediately and call for emergency dispatch.",
+        ],
+      },
+      {
+        heading: "2. Whole-House Sewage Backups",
+        body: [
+          "Raw sewage backing up into tubs or floor drains is both a property hazard and a health risk requiring immediate main-line clearing.",
+        ],
+      },
+      {
+        heading: "3. Leaking Water Heater Tanks & Gas Odors",
+        body: [
+          "If water pools around your water heater pan or closet, shut off the cold supply valve and power/gas. For rotten-egg gas odors, evacuate immediately and call 911 and Southwest Gas before calling a licensed gas plumber.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "After-Hours Burst Angle Stop Containment in Mesa",
+      scenario: "A brittle plastic toilet angle stop sheared off late at night, flooding a master bathroom.",
+      resolution: "Our on-call technician guided the homeowner to the main shutoff by phone and replaced all failing stops with brass quarter-turn ball valves the same night.",
+      technicalTakeaway: "Knowing where your main shutoff valve is located cuts water damage dramatically during an emergency.",
+    },
+    takeaway: "Facing an active plumbing emergency in Mesa? Call Prestige Plumbing Company 24/7 at (480) 885-4724.",
+  },
+  {
+    slug: "signs-your-mesa-home-needs-repiping",
+    title: "Signs Your Mesa Home Needs Repiping (Copper, Polybutylene & Galvanized)",
+    metaTitle: "Signs Your Mesa Home Needs Repiping | PEX-A Guide",
+    metaDescription: "Recurring pinhole leaks, low water pressure, rusty water & polybutylene pipes are signs your Mesa home needs repiping. Learn when PEX-A makes sense.",
+    excerpt: "Spot repairs only buy time when aging copper, galvanized steel, or polybutylene supply lines begin failing across your Mesa home.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: "6 min read",
+    category: "Repiping",
+    image: "repiping",
+    quickAnswer:
+      "Key signs your Mesa home needs repiping include two or more pinhole leaks in 12 months, visible gray polybutylene (Quest) piping, severe pressure drops when two fixtures run, or rusty water from pre-1970s galvanized pipes. Upgrading to Uponor PEX-A permanently stops internal corrosion.",
+    sections: [
+      {
+        heading: "1. Two or More Pinhole Leaks Within a Year",
+        body: [
+          "In East Valley hard water and high supply pressure, copper pinhole leaks rarely stay isolated. Once corrosion thins the pipe wall in one spot, nearby sections are usually at the same stage.",
+        ],
+      },
+      {
+        heading: "2. Gray Polybutylene or Corroded Galvanized Pipes",
+        body: [
+          "Polybutylene pipes installed in 1978–1995 homes react with municipal disinfectants and crack without warning. Pre-1970s galvanized steel pipes rust shut from the inside out, choking shower pressure.",
+        ],
+      },
+      {
+        heading: "3. Why Uponor PEX-A Is Ideal for Mesa Homes",
+        body: [
+          "Uponor PEX-A expansion tubing resists Arizona mineral scale, routes cleanly through attic spaces to bypass under-slab copper, and carries a 25-year manufacturer warranty.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "Whole-Home PEX-A Repipe in East Mesa",
+      scenario: "A 1986 Mesa home suffered three copper pinhole leaks behind drywall and under the kitchen slab within 10 months.",
+      resolution: "Our crew completed a full Uponor PEX-A repipe with new brass quarter-turn shutoffs in two days, restoring water every evening.",
+      technicalTakeaway: "Proactive repiping costs far less than repeated drywall tear-outs and water damage claims.",
+    },
+    takeaway: "Ready for an honest pipe assessment in Mesa, Chandler, or Gilbert? Call Prestige Plumbing Company at (480) 885-4724.",
+  },
+  {
+    slug: "when-to-replace-sewer-line-mesa-az",
+    title: "When Should You Replace a Sewer Line vs. Repair It in Mesa, AZ?",
+    metaTitle: "When Should You Replace a Sewer Line? | Mesa Guide",
+    metaDescription: "Repeated backups, collapsed cast-iron, severe root intrusion & pipe bellies help determine when to replace a sewer line in Mesa, AZ.",
+    excerpt: "Not every sewer backup requires excavation—but knowing when a line is structurally failing saves you from paying for repeated snaking calls.",
+    author: "Jesse Leyva (Founder & Master Plumber)",
+    technicalReviewer: "Jesse Leyva, Master Plumber",
+    date: "2026-12-16",
+    updatedDate: "2026-12-16",
+    readTime: "6 min read",
+    category: "Drains & Sewer",
+    image: "drainAndSewer",
+    quickAnswer:
+      "You should consider replacing or relining a sewer line when an HD camera inspection reveals a collapsed pipe, severe offset joints, heavy root structural damage, or a deep pipe 'belly' holding standing sewage. Isolated clogs or minor roots can usually be cleared with hydro jetting.",
+    sections: [
+      {
+        heading: "1. When Drain Clearing or Hydro Jetting Is Enough",
+        body: [
+          "If the pipe walls are intact and straight, 4,000 PSI hydro jetting removes grease, scale, and early root hairs without replacing the line.",
+        ],
+      },
+      {
+        heading: "2. Camera Findings That Point to Replacement",
+        body: [
+          "Structural replacement or spot repair is warranted when HD video shows:",
+        ],
+        list: [
+          "Collapsed, crushed, or bottomed-out cast-iron/Orangeburg sections",
+          "Severe offset joints catching waste and paper every few weeks",
+          "Deep sags ('bellies') where standing water causes chronic solids buildup",
+        ],
+      },
+      {
+        heading: "3. Spot Repair vs. Full Lateral Replacement",
+        body: [
+          "When damage is confined to one short section near a tree or driveway, a targeted spot repair may solve the issue. When an entire 1960s lateral is deteriorated, full replacement provides lasting peace of mind.",
+        ],
+      },
+    ],
+    documentedExample: {
+      title: "HD Camera Diagnosis: Offset Clay Joint in West Mesa",
+      scenario: "Homeowner faced main-line backups every 6 weeks despite repeated cabling.",
+      resolution: "Our digital locator and camera pinpointed a 2-inch vertical offset at 38 feet. A targeted spot replacement resolved the issue permanently without tearing up the entire yard.",
+      technicalTakeaway: "Always get video camera proof before approving a full sewer line excavation.",
+    },
+    takeaway: "Need an honest HD sewer camera inspection in Mesa, AZ? Call Prestige Plumbing Company at (480) 885-4724.",
   },
 ];
 
